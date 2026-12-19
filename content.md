@@ -16,23 +16,23 @@ We aspire to be a generation of young adults who encounter the presence of God i
 
 ## Pillars
 
-### 01. Knowledge of God
+### 01. Community Formation (Community in God)
+Scripture: Matthew 18:20
+Quote: For where two or three are gathered in my name, there am I in the midst of them.
+Summary: Building authentic, Christ-centered friendships—walking together as the Body of Christ so our community reflects the presence of God.
+Detail: In a world that often feels disconnected, we foster belonging and unity. As we walk together, we strengthen one another, become better neighbors, and reflect God’s love to Lakeland through hospitality and service.
+
+### 02. Faith Formation (Knowledge of God)
 Scripture: 1 Corinthians 2:5
 Quote: That your faith may not rest in the wisdom of men but in the power of God.
 Summary: Growing in understanding of Scripture, Catholic teaching, and the life of the Church so every part of daily life is lived in the light of God’s presence.
 Detail: Many of us received faith formation as children—through school, parish programs, or family life. Yet as young adults, learning about God cannot end with graduation. By pursuing wisdom together, we gain clarity and confidence to live faithfully and share truth with others.
 
-### 02. Closeness with God
+### 03. Spiritual Formation (Closeness with God)
 Scripture: James 4:8
 Quote: Draw near to God, and he will draw near to you.
 Summary: Cultivating a deep, personal relationship with Christ through prayer, the sacraments, and daily devotion in every joyful or difficult season.
 Detail: Coram Deo reminds us that God is not distant but intimately close. Learning to fall in love with God anchors our hope and peace, guiding decisions and grounding our vocation in His enduring presence.
-
-### 03. Community in God
-Scripture: Matthew 18:20
-Quote: For where two or three are gathered in my name, there am I in the midst of them.
-Summary: Building authentic, Christ-centered friendships—walking together as the Body of Christ so our community reflects the presence of God.
-Detail: In a world that often feels disconnected, we foster belonging and unity. As we walk together, we strengthen one another, become better neighbors, and reflect God’s love to Lakeland through hospitality and service.
 
 ## Formation Tracks
 
