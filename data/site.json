@@ -1,0 +1,129 @@
+{
+    "hero": {
+        "title": "Coram Deo Young Adults",
+        "subtitle": "Catholic Young Adults · Lakeland, FL · Ages 18–30",
+        "tagline": "Know God. Love God. Live in His Presence.",
+        "meeting": "Tuesdays at 7:00 PM · Campisi Center",
+        "address": "Resurrection Catholic Church, 333 Terrace Way, Lakeland, FL 33813",
+        "launchNote": "First launched Tuesday, October 7th · Schedule varies around holidays",
+        "heroImage": "./images/hero_coram_deo.jpg"
+    },
+    "about": {
+        "purpose": "Created to live Coram Deo — in the presence of God in all things — by pursuing knowledge of Him, growing in closeness with Him, and building community in Him.",
+        "mission": "We aspire to be a generation of young adults who encounter the presence of God in every aspect of life, are formed by truth, rooted in prayer, and united as the Body of Christ — transforming the world through His love."
+    },
+    "pillars": [
+        {
+            "index": "01.",
+            "name": "Knowledge of God",
+            "scriptureRef": "1 Corinthians 2:5",
+            "quote": "That your faith may not rest in the wisdom of men but in the power of God.",
+            "summary": "Growing in understanding of Scripture, Catholic teaching, and the life of the Church so every part of daily life is lived in the light of God’s presence.",
+            "detail": "Many of us received faith formation as children—through school, parish programs, or family life. Yet as young adults, learning about God cannot end with graduation. By pursuing wisdom together, we gain clarity and confidence to live faithfully and share truth with others."
+        },
+        {
+            "index": "02.",
+            "name": "Closeness with God",
+            "scriptureRef": "James 4:8",
+            "quote": "Draw near to God, and he will draw near to you.",
+            "summary": "Cultivating a deep, personal relationship with Christ through prayer, the sacraments, and daily devotion in every joyful or difficult season.",
+            "detail": "Coram Deo reminds us that God is not distant but intimately close. Learning to fall in love with God anchors our hope and peace, guiding decisions and grounding our vocation in His enduring presence."
+        },
+        {
+            "index": "03.",
+            "name": "Community in God",
+            "scriptureRef": "Matthew 18:20",
+            "quote": "For where two or three are gathered in my name, there am I in the midst of them.",
+            "summary": "Building authentic, Christ-centered friendships—walking together as the Body of Christ so our community reflects the presence of God.",
+            "detail": "In a world that often feels disconnected, we foster belonging and unity. As we walk together, we strengthen one another, become better neighbors, and reflect God’s love to Lakeland through hospitality and service."
+        }
+    ],
+    "formationTracks": [
+        {
+            "label": "Community",
+            "heading": "Community Formation",
+            "lead": "Intentional relationships that carry beyond a single Tuesday evening.",
+            "pillar": "Community in God",
+            "image": "./images/sermon_community_table.jpg",
+            "caption": "Fig. 01 — Weekly table fellowship and small group dialogue.",
+            "practices": [
+                {
+                    "title": "Weekly Small Groups",
+                    "detail": "Gather once a week to discuss Scripture, share life honestly, and foster lasting friendships."
+                },
+                {
+                    "title": "Monthly Social Gatherings",
+                    "detail": "Relaxed dinners, coffee nights, and Lakeland outings built to welcome new and returning members."
+                },
+                {
+                    "title": "Service Projects",
+                    "detail": "Serving our local parish and neighborhood together through shared action and purpose."
+                },
+                {
+                    "title": "Peer Mentoring",
+                    "detail": "Accountability partnerships supporting young adults through college, work, and vocational discernment."
+                }
+            ]
+        },
+        {
+            "label": "Faith",
+            "heading": "Faith Formation",
+            "lead": "Grounded teaching rooted in Scripture, the Catechism, and Catholic tradition.",
+            "pillar": "Knowledge of God",
+            "image": "./images/sermon_sacred_scripture.jpg",
+            "caption": "Fig. 02 — Guided Scripture study and Catechism reading.",
+            "practices": [
+                {
+                    "title": "Talks & Q&A Nights",
+                    "detail": "Regular conversations with priests, deacons, and theologians on core Church teachings."
+                },
+                {
+                    "title": "Scripture Studies & Book Clubs",
+                    "detail": "Guided reading groups to deepen fluency in the Bible and enduring spiritual classics."
+                },
+                {
+                    "title": "Apologetics Workshops",
+                    "detail": "Equipping young adults to articulate faith thoughtfully and answer tough contemporary questions."
+                },
+                {
+                    "title": "Catechism & Encyclicals",
+                    "detail": "Primary Church sources guiding every teaching series with clarity and fidelity."
+                }
+            ]
+        },
+        {
+            "label": "Spiritual",
+            "heading": "Spiritual Formation",
+            "lead": "Unrushed space to encounter Christ directly in prayer and the sacraments.",
+            "pillar": "Closeness with God",
+            "image": "./images/formation_prayer.jpg",
+            "caption": "Fig. 03 — Evening candlelit prayer and Eucharistic adoration.",
+            "practices": [
+                {
+                    "title": "Silent Prayer & Adoration",
+                    "detail": "Dedicated evenings of Eucharistic adoration cultivating stillness and personal encounter."
+                },
+                {
+                    "title": "Sacramental Life",
+                    "detail": "Encouraging regular Confession and reception of the Eucharist as anchors of daily renewal."
+                },
+                {
+                    "title": "Prayer Traditions",
+                    "detail": "Hands-on formation in the Rosary, Lectio Divina, and the Liturgy of the Hours."
+                },
+                {
+                    "title": "Retreats & Pilgrimages",
+                    "detail": "Seasonal days of recollection and pilgrimage creating space for reflection and discernment."
+                }
+            ]
+        }
+    ],
+    "contact": {
+        "directorName": "Dominic Stross",
+        "directorRole": "Director of Coram Deo Young Adults",
+        "email": "dominicstross@gmail.com",
+        "phone": "(863) 409-1428",
+        "instagramHandle": "@coramdeolakeland",
+        "instagramUrl": "https://www.instagram.com/coramdeolakeland/"
+    }
+}
