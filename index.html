@@ -1,15 +1,19 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Coram Deo — Catholic Young Adults · Lakeland, FL</title>
-  <meta name="description" content="Know God. Love God. Live in His Presence. Catholic Young Adults ministry (Ages 18–30) at Resurrection Catholic Church in Lakeland, FL." />
+  <meta name="description"
+    content="Know God. Love God. Live in His Presence. Catholic Young Adults ministry (Ages 18–30) at Resurrection Catholic Church in Lakeland, FL." />
 
   <!-- Google Fonts: Cormorant Garamond (Editorial Serif) & Inter (Crisp Sans) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -52,17 +56,25 @@
       font-family: 'Inter', system-ui, sans-serif;
       transition: background-color 0.3s ease, color 0.3s ease;
     }
-    h1, h2, h3, h4, .font-serif {
+
+    h1,
+    h2,
+    h3,
+    h4,
+    .font-serif {
       font-family: 'Cormorant Garamond', Georgia, serif;
     }
+
     .tab-active {
       border-bottom: 2px solid #9A7B4F;
       color: #1F1E1C;
     }
+
     .dark .tab-active {
       border-bottom: 2px solid #C8A978;
       color: #F4F1EA;
     }
+
     /* Smooth modal fade */
     .modal-backdrop {
       background-color: rgba(22, 21, 19, 0.72);
@@ -70,7 +82,9 @@
     }
   </style>
 </head>
-<body class="bg-lightBg text-lightInk dark:bg-darkBg dark:text-darkInk antialiased selection:bg-lightAccent/20 dark:selection:bg-darkAccent/30">
+
+<body
+  class="bg-lightBg text-lightInk dark:bg-darkBg dark:text-darkInk antialiased selection:bg-lightAccent/20 dark:selection:bg-darkAccent/30">
 
   <!-- ===================================================================== -->
   <!-- SITE CONFIGURATION & FEATURE FLAGS (Edit here for GitHub Pages)       -->
@@ -91,9 +105,9 @@
 
       // Optional GitHub Repo paths for live browser fetching (gracefully falls back to built-in data)
       REPO_DATA_PATHS: {
-        announcementsXlsx: './data/announcements.xlsx',
-        scheduleXlsx: './data/schedule.xlsx',
-        contentMd: './data/content.md',
+        announcementsXlsx: './announcements.xlsx',
+        scheduleXlsx: './schedule.xlsx',
+        contentMd: './content.md',
       }
     };
 
@@ -112,11 +126,13 @@
   <!-- ===================================================================== -->
   <!-- STICKY MINIMALIST HEADER                                              -->
   <!-- ===================================================================== -->
-  <header class="sticky top-0 z-40 border-b border-lightBorder/80 dark:border-darkBorder/80 bg-lightBg/90 dark:bg-darkBg/90 backdrop-blur-md">
+  <header
+    class="sticky top-0 z-40 border-b border-lightBorder/80 dark:border-darkBorder/80 bg-lightBg/90 dark:bg-darkBg/90 backdrop-blur-md">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
       <!-- Wordmark -->
       <a href="#top" class="flex flex-col leading-none group">
-        <span class="font-serif text-2xl sm:text-3xl font-semibold tracking-tight text-lightInk dark:text-darkInk group-hover:text-lightAccent dark:group-hover:text-darkAccent transition-colors">
+        <span
+          class="font-serif text-2xl sm:text-3xl font-semibold tracking-tight text-lightInk dark:text-darkInk group-hover:text-lightAccent dark:group-hover:text-darkAccent transition-colors">
           Coram Deo
         </span>
         <span class="text-[10px] uppercase tracking-[0.2em] text-lightMuted dark:text-darkMuted mt-0.5">
@@ -131,28 +147,37 @@
         <a href="#formation" class="hover:text-lightInk dark:hover:text-darkInk transition-colors">Formation</a>
         <a href="#announcements" class="hover:text-lightInk dark:hover:text-darkInk transition-colors">Announcements</a>
         <a href="#schedule" class="hover:text-lightInk dark:hover:text-darkInk transition-colors">Schedule</a>
-        <a href="#small-groups" id="nav-small-groups" class="hidden hover:text-lightInk dark:hover:text-darkInk transition-colors">Small Groups</a>
-        <a href="#media" id="nav-media" class="hidden hover:text-lightInk dark:hover:text-darkInk transition-colors">Media</a>
-        <a href="#connect" class="px-4 py-2 rounded-full bg-lightInk text-lightBg dark:bg-darkInk dark:text-darkBg hover:bg-lightAccent dark:hover:bg-darkAccent transition-colors text-xs uppercase tracking-wider">
+        <a href="#small-groups" id="nav-small-groups"
+          class="hidden hover:text-lightInk dark:hover:text-darkInk transition-colors">Small Groups</a>
+        <a href="#media" id="nav-media"
+          class="hidden hover:text-lightInk dark:hover:text-darkInk transition-colors">Media</a>
+        <a href="#connect"
+          class="px-4 py-2 rounded-full bg-lightInk text-lightBg dark:bg-darkInk dark:text-darkBg hover:bg-lightAccent dark:hover:bg-darkAccent transition-colors text-xs uppercase tracking-wider">
           Connect
         </a>
       </nav>
 
       <!-- Right Actions: Theme Toggle & Mobile Menu Button -->
       <div class="flex items-center gap-2 sm:gap-3">
-        <button id="theme-toggle" aria-label="Toggle dark mode" class="p-2.5 rounded-full border border-lightBorder dark:border-darkBorder text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk hover:border-lightAccent dark:hover:border-darkAccent transition-colors">
+        <button id="theme-toggle" aria-label="Toggle dark mode"
+          class="p-2.5 rounded-full border border-lightBorder dark:border-darkBorder text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk hover:border-lightAccent dark:hover:border-darkAccent transition-colors">
           <!-- Sun icon (shown in dark mode) -->
-          <svg id="icon-sun" class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <svg id="icon-sun" class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="1.8"
+            viewBox="0 0 24 24">
             <circle cx="12" cy="12" r="5"></circle>
-            <path stroke-linecap="round" d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72l1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+            <path stroke-linecap="round"
+              d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72l1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42">
+            </path>
           </svg>
           <!-- Moon icon (shown in light mode) -->
-          <svg id="icon-moon" class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <svg id="icon-moon" class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="1.8"
+            viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
           </svg>
         </button>
 
-        <button id="mobile-menu-btn" aria-label="Open menu" class="md:hidden p-2.5 rounded-full border border-lightBorder dark:border-darkBorder text-lightInk dark:text-darkInk">
+        <button id="mobile-menu-btn" aria-label="Open menu"
+          class="md:hidden p-2.5 rounded-full border border-lightBorder dark:border-darkBorder text-lightInk dark:text-darkInk">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
           </svg>
@@ -161,15 +186,26 @@
     </div>
 
     <!-- Mobile Navigation Drawer -->
-    <div id="mobile-menu" class="hidden md:hidden border-t border-lightBorder dark:border-darkBorder bg-lightBg dark:bg-darkBg px-4 py-4 space-y-3 text-sm">
-      <a href="#about" class="block py-1.5 text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk">About</a>
-      <a href="#pillars" class="block py-1.5 text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk">Pillars</a>
-      <a href="#formation" class="block py-1.5 text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk">Formation</a>
-      <a href="#announcements" class="block py-1.5 text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk">Announcements</a>
-      <a href="#schedule" class="block py-1.5 text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk">Schedule</a>
-      <a href="#small-groups" id="mobile-nav-small-groups" class="hidden py-1.5 text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk">Small Groups</a>
-      <a href="#media" id="mobile-nav-media" class="hidden py-1.5 text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk">Media Library</a>
-      <a href="#connect" class="inline-block mt-2 px-5 py-2.5 rounded-full bg-lightInk text-lightBg dark:bg-darkInk dark:text-darkBg text-xs uppercase tracking-wider font-medium">
+    <div id="mobile-menu"
+      class="hidden md:hidden border-t border-lightBorder dark:border-darkBorder bg-lightBg dark:bg-darkBg px-4 py-4 space-y-3 text-sm">
+      <a href="#about"
+        class="block py-1.5 text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk">About</a>
+      <a href="#pillars"
+        class="block py-1.5 text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk">Pillars</a>
+      <a href="#formation"
+        class="block py-1.5 text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk">Formation</a>
+      <a href="#announcements"
+        class="block py-1.5 text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk">Announcements</a>
+      <a href="#schedule"
+        class="block py-1.5 text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk">Schedule</a>
+      <a href="#small-groups" id="mobile-nav-small-groups"
+        class="hidden py-1.5 text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk">Small
+        Groups</a>
+      <a href="#media" id="mobile-nav-media"
+        class="hidden py-1.5 text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk">Media
+        Library</a>
+      <a href="#connect"
+        class="inline-block mt-2 px-5 py-2.5 rounded-full bg-lightInk text-lightBg dark:bg-darkInk dark:text-darkBg text-xs uppercase tracking-wider font-medium">
         I'm New / Connect
       </a>
     </div>
@@ -186,27 +222,34 @@
             <p class="text-xs sm:text-sm uppercase tracking-[0.22em] text-lightAccent dark:text-darkAccent font-medium">
               Catholic Young Adults · Lakeland, FL · Ages 18–30
             </p>
-            <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-medium tracking-tight leading-[1.06] text-lightInk dark:text-darkInk">
+            <h1
+              class="font-serif text-5xl sm:text-6xl lg:text-7xl font-medium tracking-tight leading-[1.06] text-lightInk dark:text-darkInk">
               Know God. Love God.<br />
               <span class="italic text-lightAccent dark:text-darkAccent">Live in His Presence.</span>
             </h1>
             <p class="text-base sm:text-lg text-lightMuted dark:text-darkMuted max-w-2xl leading-relaxed">
-              Created to live <em class="font-serif text-xl text-lightInk dark:text-darkInk">Coram Deo</em> — in the presence of God in all things — at Resurrection Catholic Church.
+              Created to live <em class="font-serif text-xl text-lightInk dark:text-darkInk">Coram Deo</em> — in the
+              presence of God in all things — at Resurrection Catholic Church.
             </p>
 
             <!-- Meeting Info Bar -->
-            <div class="pt-2 flex flex-col sm:flex-row sm:items-center gap-3 text-sm text-lightMuted dark:text-darkMuted">
+            <div
+              class="pt-2 flex flex-col sm:flex-row sm:items-center gap-3 text-sm text-lightMuted dark:text-darkMuted">
               <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-lightAccent dark:text-darkAccent flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <svg class="w-4 h-4 text-lightAccent dark:text-darkAccent flex-shrink-0" fill="none"
+                  stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
                   <circle cx="12" cy="12" r="10"></circle>
                   <path stroke-linecap="round" d="M12 6v6l4 2"></path>
                 </svg>
-                <span><strong class="text-lightInk dark:text-darkInk font-medium">Tuesdays at 7:00 PM</strong> · Campisi Center</span>
+                <span><strong class="text-lightInk dark:text-darkInk font-medium">Tuesdays at 7:00 PM</strong> · Campisi
+                  Center</span>
               </div>
               <span class="hidden sm:inline text-lightBorder dark:text-darkBorder">|</span>
               <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-lightAccent dark:text-darkAccent flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                <svg class="w-4 h-4 text-lightAccent dark:text-darkAccent flex-shrink-0" fill="none"
+                  stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
                   <circle cx="12" cy="11" r="3"></circle>
                 </svg>
                 <span>Resurrection Catholic Church, 333 Terrace Way, Lakeland, FL 33813</span>
@@ -215,10 +258,12 @@
 
             <!-- CTAs -->
             <div class="pt-4 flex flex-wrap gap-3 sm:gap-4">
-              <a href="#connect" class="px-7 py-3.5 rounded-full bg-lightInk text-lightBg dark:bg-darkInk dark:text-darkBg hover:bg-lightAccent dark:hover:bg-darkAccent transition-colors text-sm font-medium tracking-wide">
+              <a href="#connect"
+                class="px-7 py-3.5 rounded-full bg-lightInk text-lightBg dark:bg-darkInk dark:text-darkBg hover:bg-lightAccent dark:hover:bg-darkAccent transition-colors text-sm font-medium tracking-wide">
                 I'm New / Connect
               </a>
-              <a href="#schedule" class="px-7 py-3.5 rounded-full border border-lightBorder dark:border-darkBorder text-lightInk dark:text-darkInk hover:border-lightAccent dark:hover:border-darkAccent hover:text-lightAccent dark:hover:text-darkAccent transition-colors text-sm font-medium tracking-wide">
+              <a href="#schedule"
+                class="px-7 py-3.5 rounded-full border border-lightBorder dark:border-darkBorder text-lightInk dark:text-darkInk hover:border-lightAccent dark:hover:border-darkAccent hover:text-lightAccent dark:hover:text-darkAccent transition-colors text-sm font-medium tracking-wide">
                 Upcoming Schedule
               </a>
             </div>
@@ -226,18 +271,22 @@
 
           <!-- Editorial Minimalist Feature Card -->
           <div class="lg:col-span-4">
-            <div class="rounded-2xl bg-lightCard dark:bg-darkCard border border-lightBorder dark:border-darkBorder p-7 sm:p-8 space-y-5">
+            <div
+              class="rounded-2xl bg-lightCard dark:bg-darkCard border border-lightBorder dark:border-darkBorder p-7 sm:p-8 space-y-5">
               <div class="flex items-center justify-between border-b border-lightBorder dark:border-darkBorder pb-4">
-                <span class="text-xs uppercase tracking-[0.18em] text-lightMuted dark:text-darkMuted">Latin Meaning</span>
+                <span class="text-xs uppercase tracking-[0.18em] text-lightMuted dark:text-darkMuted">Latin
+                  Meaning</span>
                 <span class="font-serif italic text-lightAccent dark:text-darkAccent text-lg">Coram Deo</span>
               </div>
               <p class="font-serif text-2xl leading-snug text-lightInk dark:text-darkInk">
                 “Before the face of God.”
               </p>
               <p class="text-sm text-lightMuted dark:text-darkMuted leading-relaxed">
-                A reminder that every conversation, friendship, prayer, and ordinary Tuesday evening unfolds in His loving presence.
+                A reminder that every conversation, friendship, prayer, and ordinary Tuesday evening unfolds in His
+                loving presence.
               </p>
-              <p class="text-xs text-lightMuted/80 dark:text-darkMuted/80 pt-2 border-t border-lightBorder dark:border-darkBorder">
+              <p
+                class="text-xs text-lightMuted/80 dark:text-darkMuted/80 pt-2 border-t border-lightBorder dark:border-darkBorder">
                 Schedule varies around holidays · First launched Oct 7th
               </p>
             </div>
@@ -253,22 +302,27 @@
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid md:grid-cols-2 gap-10 lg:gap-16">
           <div class="space-y-4">
-            <p class="text-xs uppercase tracking-[0.2em] text-lightAccent dark:text-darkAccent font-medium">Our Purpose</p>
+            <p class="text-xs uppercase tracking-[0.2em] text-lightAccent dark:text-darkAccent font-medium">Our Purpose
+            </p>
             <h2 class="font-serif text-3xl sm:text-4xl font-medium text-lightInk dark:text-darkInk leading-tight">
               In the presence of God in all things.
             </h2>
             <p class="text-base text-lightMuted dark:text-darkMuted leading-relaxed">
-              Created to live Coram Deo — in the presence of God in all things — by pursuing knowledge of Him, growing in closeness with Him, and building community in Him.
+              Created to live Coram Deo — in the presence of God in all things — by pursuing knowledge of Him, growing
+              in closeness with Him, and building community in Him.
             </p>
           </div>
 
           <div class="space-y-4">
-            <p class="text-xs uppercase tracking-[0.2em] text-lightAccent dark:text-darkAccent font-medium">Our Mission</p>
+            <p class="text-xs uppercase tracking-[0.2em] text-lightAccent dark:text-darkAccent font-medium">Our Mission
+            </p>
             <h2 class="font-serif text-3xl sm:text-4xl font-medium text-lightInk dark:text-darkInk leading-tight">
               Formed by truth, rooted in prayer, united in Christ.
             </h2>
             <p class="text-base text-lightMuted dark:text-darkMuted leading-relaxed">
-              We aspire to be a generation of young adults who encounter the presence of God in every aspect of life, are formed by truth, rooted in prayer, and united as the Body of Christ — transforming the world through His love.
+              We aspire to be a generation of young adults who encounter the presence of God in every aspect of life,
+              are formed by truth, rooted in prayer, and united as the Body of Christ — transforming the world through
+              His love.
             </p>
           </div>
         </div>
@@ -278,70 +332,90 @@
     <!-- ===================================================================== -->
     <!-- THREE PILLARS SECTION                                                 -->
     <!-- ===================================================================== -->
-    <section id="pillars" class="py-20 sm:py-24 border-b border-lightBorder dark:border-darkBorder bg-lightCard/50 dark:bg-darkCard/40">
+    <section id="pillars"
+      class="py-20 sm:py-24 border-b border-lightBorder dark:border-darkBorder bg-lightCard/50 dark:bg-darkCard/40">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-2xl mb-12 sm:mb-16 space-y-3">
           <p class="text-xs uppercase tracking-[0.2em] text-lightAccent dark:text-darkAccent font-medium">Foundation</p>
-          <h2 class="font-serif text-4xl sm:text-5xl font-medium text-lightInk dark:text-darkInk">Three Pillars of Coram Deo</h2>
+          <h2 class="font-serif text-4xl sm:text-5xl font-medium text-lightInk dark:text-darkInk">Three Pillars of Coram
+            Deo</h2>
         </div>
 
         <div class="grid md:grid-cols-3 gap-6 lg:gap-8">
           <!-- Pillar 01 -->
-          <article class="rounded-2xl bg-lightBg dark:bg-darkCard border border-lightBorder dark:border-darkBorder p-7 sm:p-8 flex flex-col justify-between">
+          <article
+            class="rounded-2xl bg-lightBg dark:bg-darkCard border border-lightBorder dark:border-darkBorder p-7 sm:p-8 flex flex-col justify-between">
             <div class="space-y-4">
               <div class="flex items-baseline justify-between">
                 <span class="font-serif text-3xl text-lightAccent dark:text-darkAccent">01.</span>
-                <span class="text-xs uppercase tracking-widest text-lightMuted dark:text-darkMuted">1 Corinthians 2:5</span>
+                <span class="text-xs uppercase tracking-widest text-lightMuted dark:text-darkMuted">1 Corinthians
+                  2:5</span>
               </div>
-              <h3 class="font-serif text-2xl sm:text-3xl font-medium text-lightInk dark:text-darkInk">Knowledge of God</h3>
-              <blockquote class="font-serif italic text-lg text-lightInk/90 dark:text-darkInk/90 border-l-2 border-lightAccent dark:border-darkAccent pl-4 py-1">
+              <h3 class="font-serif text-2xl sm:text-3xl font-medium text-lightInk dark:text-darkInk">Knowledge of God
+              </h3>
+              <blockquote
+                class="font-serif italic text-lg text-lightInk/90 dark:text-darkInk/90 border-l-2 border-lightAccent dark:border-darkAccent pl-4 py-1">
                 “That your faith may not rest in the wisdom of men but in the power of God.”
               </blockquote>
               <p class="text-sm font-medium text-lightInk dark:text-darkInk leading-relaxed">
-                Growing in understanding of Scripture, Catholic teaching, and the life of the Church so every part of daily life is lived in the light of God’s presence.
+                Growing in understanding of Scripture, Catholic teaching, and the life of the Church so every part of
+                daily life is lived in the light of God’s presence.
               </p>
               <p class="text-sm text-lightMuted dark:text-darkMuted leading-relaxed">
-                Many of us received faith formation as children—through school, parish programs, or family life. Yet as young adults, learning about God cannot end with graduation. By pursuing wisdom together, we gain clarity and confidence to live faithfully and share truth with others.
+                Many of us received faith formation as children—through school, parish programs, or family life. Yet as
+                young adults, learning about God cannot end with graduation. By pursuing wisdom together, we gain
+                clarity and confidence to live faithfully and share truth with others.
               </p>
             </div>
           </article>
 
           <!-- Pillar 02 -->
-          <article class="rounded-2xl bg-lightBg dark:bg-darkCard border border-lightBorder dark:border-darkBorder p-7 sm:p-8 flex flex-col justify-between">
+          <article
+            class="rounded-2xl bg-lightBg dark:bg-darkCard border border-lightBorder dark:border-darkBorder p-7 sm:p-8 flex flex-col justify-between">
             <div class="space-y-4">
               <div class="flex items-baseline justify-between">
                 <span class="font-serif text-3xl text-lightAccent dark:text-darkAccent">02.</span>
                 <span class="text-xs uppercase tracking-widest text-lightMuted dark:text-darkMuted">James 4:8</span>
               </div>
-              <h3 class="font-serif text-2xl sm:text-3xl font-medium text-lightInk dark:text-darkInk">Closeness with God</h3>
-              <blockquote class="font-serif italic text-lg text-lightInk/90 dark:text-darkInk/90 border-l-2 border-lightAccent dark:border-darkAccent pl-4 py-1">
+              <h3 class="font-serif text-2xl sm:text-3xl font-medium text-lightInk dark:text-darkInk">Closeness with God
+              </h3>
+              <blockquote
+                class="font-serif italic text-lg text-lightInk/90 dark:text-darkInk/90 border-l-2 border-lightAccent dark:border-darkAccent pl-4 py-1">
                 “Draw near to God, and he will draw near to you.”
               </blockquote>
               <p class="text-sm font-medium text-lightInk dark:text-darkInk leading-relaxed">
-                Cultivating a deep, personal relationship with Christ through prayer, the sacraments, and daily devotion in every joyful or difficult season.
+                Cultivating a deep, personal relationship with Christ through prayer, the sacraments, and daily devotion
+                in every joyful or difficult season.
               </p>
               <p class="text-sm text-lightMuted dark:text-darkMuted leading-relaxed">
-                Coram Deo reminds us that God is not distant but intimately close. Learning to fall in love with God anchors our hope and peace, guiding decisions and grounding our vocation in His enduring presence.
+                Coram Deo reminds us that God is not distant but intimately close. Learning to fall in love with God
+                anchors our hope and peace, guiding decisions and grounding our vocation in His enduring presence.
               </p>
             </div>
           </article>
 
           <!-- Pillar 03 -->
-          <article class="rounded-2xl bg-lightBg dark:bg-darkCard border border-lightBorder dark:border-darkBorder p-7 sm:p-8 flex flex-col justify-between">
+          <article
+            class="rounded-2xl bg-lightBg dark:bg-darkCard border border-lightBorder dark:border-darkBorder p-7 sm:p-8 flex flex-col justify-between">
             <div class="space-y-4">
               <div class="flex items-baseline justify-between">
                 <span class="font-serif text-3xl text-lightAccent dark:text-darkAccent">03.</span>
                 <span class="text-xs uppercase tracking-widest text-lightMuted dark:text-darkMuted">Matthew 18:20</span>
               </div>
-              <h3 class="font-serif text-2xl sm:text-3xl font-medium text-lightInk dark:text-darkInk">Community in God</h3>
-              <blockquote class="font-serif italic text-lg text-lightInk/90 dark:text-darkInk/90 border-l-2 border-lightAccent dark:border-darkAccent pl-4 py-1">
+              <h3 class="font-serif text-2xl sm:text-3xl font-medium text-lightInk dark:text-darkInk">Community in God
+              </h3>
+              <blockquote
+                class="font-serif italic text-lg text-lightInk/90 dark:text-darkInk/90 border-l-2 border-lightAccent dark:border-darkAccent pl-4 py-1">
                 “For where two or three are gathered in my name, there am I in the midst of them.”
               </blockquote>
               <p class="text-sm font-medium text-lightInk dark:text-darkInk leading-relaxed">
-                Building authentic, Christ-centered friendships—walking together as the Body of Christ so our community reflects the presence of God.
+                Building authentic, Christ-centered friendships—walking together as the Body of Christ so our community
+                reflects the presence of God.
               </p>
               <p class="text-sm text-lightMuted dark:text-darkMuted leading-relaxed">
-                In a world that often feels disconnected, we foster belonging and unity. As we walk together, we strengthen one another, become better neighbors, and reflect God’s love to Lakeland through hospitality and service.
+                In a world that often feels disconnected, we foster belonging and unity. As we walk together, we
+                strengthen one another, become better neighbors, and reflect God’s love to Lakeland through hospitality
+                and service.
               </p>
             </div>
           </article>
@@ -356,26 +430,35 @@
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div class="space-y-3 max-w-xl">
-            <p class="text-xs uppercase tracking-[0.2em] text-lightAccent dark:text-darkAccent font-medium">How We Grow</p>
-            <h2 class="font-serif text-4xl sm:text-5xl font-medium text-lightInk dark:text-darkInk">Formation Tracks</h2>
+            <p class="text-xs uppercase tracking-[0.2em] text-lightAccent dark:text-darkAccent font-medium">How We Grow
+            </p>
+            <h2 class="font-serif text-4xl sm:text-5xl font-medium text-lightInk dark:text-darkInk">Formation Tracks
+            </h2>
           </div>
 
           <!-- Track Tabs -->
-          <div class="flex border-b border-lightBorder dark:border-darkBorder gap-6 sm:gap-8" role="tablist" aria-label="Formation Tracks">
-            <button data-track="community" class="track-tab tab-active pb-3 text-sm font-medium transition-colors" role="tab" aria-selected="true">
+          <div class="flex border-b border-lightBorder dark:border-darkBorder gap-6 sm:gap-8" role="tablist"
+            aria-label="Formation Tracks">
+            <button data-track="community" class="track-tab tab-active pb-3 text-sm font-medium transition-colors"
+              role="tab" aria-selected="true">
               Community
             </button>
-            <button data-track="faith" class="track-tab pb-3 text-sm font-medium text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk transition-colors" role="tab" aria-selected="false">
+            <button data-track="faith"
+              class="track-tab pb-3 text-sm font-medium text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk transition-colors"
+              role="tab" aria-selected="false">
               Faith
             </button>
-            <button data-track="spiritual" class="track-tab pb-3 text-sm font-medium text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk transition-colors" role="tab" aria-selected="false">
+            <button data-track="spiritual"
+              class="track-tab pb-3 text-sm font-medium text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk transition-colors"
+              role="tab" aria-selected="false">
               Spiritual
             </button>
           </div>
         </div>
 
         <!-- Track Content Container -->
-        <div id="formation-content" class="rounded-2xl bg-lightCard dark:bg-darkCard border border-lightBorder dark:border-darkBorder p-7 sm:p-10">
+        <div id="formation-content"
+          class="rounded-2xl bg-lightCard dark:bg-darkCard border border-lightBorder dark:border-darkBorder p-7 sm:p-10">
           <!-- Populated dynamically by JS -->
         </div>
       </div>
@@ -384,20 +467,15 @@
     <!-- ===================================================================== -->
     <!-- ANNOUNCEMENTS SECTION (Driven by Excel Schema)                        -->
     <!-- ===================================================================== -->
-    <section id="announcements" class="py-20 sm:py-24 border-b border-lightBorder dark:border-darkBorder bg-lightCard/50 dark:bg-darkCard/40">
+    <section id="announcements"
+      class="py-20 sm:py-24 border-b border-lightBorder dark:border-darkBorder bg-lightCard/50 dark:bg-darkCard/40">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div class="space-y-3">
-            <p class="text-xs uppercase tracking-[0.2em] text-lightAccent dark:text-darkAccent font-medium">Latest Updates</p>
+            <p class="text-xs uppercase tracking-[0.2em] text-lightAccent dark:text-darkAccent font-medium">Latest
+              Updates</p>
             <h2 class="font-serif text-4xl sm:text-5xl font-medium text-lightInk dark:text-darkInk">Announcements</h2>
           </div>
-
-          <button onclick="openRepoModal('excel')" class="self-start md:self-auto inline-flex items-center gap-2 px-4 py-2 rounded-full border border-lightBorder dark:border-darkBorder text-xs text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk hover:border-lightAccent dark:hover:border-darkAccent transition-colors">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V4"></path>
-            </svg>
-            Edit via Excel
-          </button>
         </div>
 
         <!-- Category Filter Pills -->
@@ -420,15 +498,9 @@
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div class="space-y-3">
             <p class="text-xs uppercase tracking-[0.2em] text-lightAccent dark:text-darkAccent font-medium">Calendar</p>
-            <h2 class="font-serif text-4xl sm:text-5xl font-medium text-lightInk dark:text-darkInk">Upcoming Schedule</h2>
+            <h2 class="font-serif text-4xl sm:text-5xl font-medium text-lightInk dark:text-darkInk">Upcoming Schedule
+            </h2>
           </div>
-
-          <button onclick="openRepoModal('excel')" class="self-start md:self-auto inline-flex items-center gap-2 px-4 py-2 rounded-full border border-lightBorder dark:border-darkBorder text-xs text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk hover:border-lightAccent dark:hover:border-darkAccent transition-colors">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V4"></path>
-            </svg>
-            Edit via Excel
-          </button>
         </div>
 
         <!-- Pillar Filter Pills -->
@@ -447,14 +519,17 @@
     <!-- HIDDEN FEATURE FLAG SECTIONS (Small Groups & Media Library)           -->
     <!-- Toggle SHOW_SMALL_GROUPS / SHOW_MEDIA_LIBRARY to true in SITE_CONFIG  -->
     <!-- ===================================================================== -->
-    <section id="small-groups" class="hidden py-20 sm:py-24 border-b border-lightBorder dark:border-darkBorder bg-lightCard/50 dark:bg-darkCard/40">
+    <section id="small-groups"
+      class="hidden py-20 sm:py-24 border-b border-lightBorder dark:border-darkBorder bg-lightCard/50 dark:bg-darkCard/40">
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-5">
         <p class="text-xs uppercase tracking-[0.2em] text-lightAccent dark:text-darkAccent font-medium">Small Groups</p>
         <h2 class="font-serif text-4xl sm:text-5xl font-medium">Walk Together Every Week</h2>
         <p class="text-lightMuted dark:text-darkMuted max-w-2xl mx-auto">
-          Small group sign-ups are managed through Planning Center so you can easily browse days, locations, and leaders.
+          Small group sign-ups are managed through Planning Center so you can easily browse days, locations, and
+          leaders.
         </p>
-        <a href="https://resurrectioncatholic.churchcenter.com/groups" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-7 py-3.5 rounded-full bg-lightInk text-lightBg dark:bg-darkInk dark:text-darkBg hover:bg-lightAccent dark:hover:bg-darkAccent transition-colors text-sm font-medium">
+        <a href="https://resurrectioncatholic.churchcenter.com/groups" target="_blank" rel="noopener noreferrer"
+          class="inline-block mt-3 px-7 py-3.5 rounded-full bg-lightInk text-lightBg dark:bg-darkInk dark:text-darkBg hover:bg-lightAccent dark:hover:bg-darkAccent transition-colors text-sm font-medium">
           Browse Small Groups on Planning Center
         </a>
       </div>
@@ -462,7 +537,8 @@
 
     <section id="media" class="hidden py-20 sm:py-24 border-b border-lightBorder dark:border-darkBorder">
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-5">
-        <p class="text-xs uppercase tracking-[0.2em] text-lightAccent dark:text-darkAccent font-medium">Media Library</p>
+        <p class="text-xs uppercase tracking-[0.2em] text-lightAccent dark:text-darkAccent font-medium">Media Library
+        </p>
         <h2 class="font-serif text-4xl sm:text-5xl font-medium">Talks & Sermons Archive</h2>
         <p class="text-lightMuted dark:text-darkMuted max-w-2xl mx-auto">
           Our past sermons and Q&A archive is currently under construction. Check back soon!
@@ -476,33 +552,48 @@
     <section id="connect" class="py-20 sm:py-24 bg-lightCard/50 dark:bg-darkCard/40">
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
-          <p class="text-xs uppercase tracking-[0.2em] text-lightAccent dark:text-darkAccent font-medium">Get Connected</p>
+          <p class="text-xs uppercase tracking-[0.2em] text-lightAccent dark:text-darkAccent font-medium">Get Connected
+          </p>
           <h2 class="font-serif text-4xl sm:text-5xl font-medium text-lightInk dark:text-darkInk">Interest Form</h2>
           <p class="text-sm sm:text-base text-lightMuted dark:text-darkMuted">
-            New to Lakeland or Resurrection? Let us know what you’re interested in and Dominic will reach out to welcome you.
+            New to Lakeland or Resurrection? Let us know what you’re interested in and Dominic will reach out to welcome
+            you.
           </p>
         </div>
 
-        <form id="interest-form" class="rounded-2xl bg-lightBg dark:bg-darkCard border border-lightBorder dark:border-darkBorder p-6 sm:p-10 space-y-6">
+        <form id="interest-form"
+          class="rounded-2xl bg-lightBg dark:bg-darkCard border border-lightBorder dark:border-darkBorder p-6 sm:p-10 space-y-6">
           <div class="grid sm:grid-cols-2 gap-5">
             <div class="space-y-1.5">
-              <label for="fullName" class="block text-xs uppercase tracking-wider text-lightMuted dark:text-darkMuted font-medium">Full Name *</label>
-              <input id="fullName" name="fullName" type="text" required placeholder="Jane Doe" class="w-full px-4 py-3 rounded-xl bg-lightCard/60 dark:bg-darkBg border border-lightBorder dark:border-darkBorder focus:outline-none focus:border-lightAccent dark:focus:border-darkAccent text-sm" />
+              <label for="fullName"
+                class="block text-xs uppercase tracking-wider text-lightMuted dark:text-darkMuted font-medium">Full Name
+                *</label>
+              <input id="fullName" name="fullName" type="text" required placeholder="Jane Doe"
+                class="w-full px-4 py-3 rounded-xl bg-lightCard/60 dark:bg-darkBg border border-lightBorder dark:border-darkBorder focus:outline-none focus:border-lightAccent dark:focus:border-darkAccent text-sm" />
             </div>
 
             <div class="space-y-1.5">
-              <label for="email" class="block text-xs uppercase tracking-wider text-lightMuted dark:text-darkMuted font-medium">Email Address *</label>
-              <input id="email" name="email" type="email" required placeholder="jane@example.com" class="w-full px-4 py-3 rounded-xl bg-lightCard/60 dark:bg-darkBg border border-lightBorder dark:border-darkBorder focus:outline-none focus:border-lightAccent dark:focus:border-darkAccent text-sm" />
+              <label for="email"
+                class="block text-xs uppercase tracking-wider text-lightMuted dark:text-darkMuted font-medium">Email
+                Address *</label>
+              <input id="email" name="email" type="email" required placeholder="jane@example.com"
+                class="w-full px-4 py-3 rounded-xl bg-lightCard/60 dark:bg-darkBg border border-lightBorder dark:border-darkBorder focus:outline-none focus:border-lightAccent dark:focus:border-darkAccent text-sm" />
             </div>
 
             <div class="space-y-1.5">
-              <label for="phone" class="block text-xs uppercase tracking-wider text-lightMuted dark:text-darkMuted font-medium">Phone (Optional)</label>
-              <input id="phone" name="phone" type="tel" placeholder="(863) 555-0123" class="w-full px-4 py-3 rounded-xl bg-lightCard/60 dark:bg-darkBg border border-lightBorder dark:border-darkBorder focus:outline-none focus:border-lightAccent dark:focus:border-darkAccent text-sm" />
+              <label for="phone"
+                class="block text-xs uppercase tracking-wider text-lightMuted dark:text-darkMuted font-medium">Phone
+                (Optional)</label>
+              <input id="phone" name="phone" type="tel" placeholder="(863) 555-0123"
+                class="w-full px-4 py-3 rounded-xl bg-lightCard/60 dark:bg-darkBg border border-lightBorder dark:border-darkBorder focus:outline-none focus:border-lightAccent dark:focus:border-darkAccent text-sm" />
             </div>
 
             <div class="space-y-1.5">
-              <label for="ageRange" class="block text-xs uppercase tracking-wider text-lightMuted dark:text-darkMuted font-medium">Age Range *</label>
-              <select id="ageRange" name="ageRange" required class="w-full px-4 py-3 rounded-xl bg-lightCard/60 dark:bg-darkBg border border-lightBorder dark:border-darkBorder focus:outline-none focus:border-lightAccent dark:focus:border-darkAccent text-sm">
+              <label for="ageRange"
+                class="block text-xs uppercase tracking-wider text-lightMuted dark:text-darkMuted font-medium">Age Range
+                *</label>
+              <select id="ageRange" name="ageRange" required
+                class="w-full px-4 py-3 rounded-xl bg-lightCard/60 dark:bg-darkBg border border-lightBorder dark:border-darkBorder focus:outline-none focus:border-lightAccent dark:focus:border-darkAccent text-sm">
                 <option value="">Select age range</option>
                 <option value="18-21">18–21</option>
                 <option value="22-25">22–25</option>
@@ -512,57 +603,75 @@
           </div>
 
           <div class="space-y-1.5">
-            <label for="referral" class="block text-xs uppercase tracking-wider text-lightMuted dark:text-darkMuted font-medium">How did you hear about us?</label>
-            <input id="referral" name="referral" type="text" placeholder="Friend, Instagram, Sunday Mass, Parish Bulletin..." class="w-full px-4 py-3 rounded-xl bg-lightCard/60 dark:bg-darkBg border border-lightBorder dark:border-darkBorder focus:outline-none focus:border-lightAccent dark:focus:border-darkAccent text-sm" />
+            <label for="referral"
+              class="block text-xs uppercase tracking-wider text-lightMuted dark:text-darkMuted font-medium">How did you
+              hear about us?</label>
+            <input id="referral" name="referral" type="text"
+              placeholder="Friend, Instagram, Sunday Mass, Parish Bulletin..."
+              class="w-full px-4 py-3 rounded-xl bg-lightCard/60 dark:bg-darkBg border border-lightBorder dark:border-darkBorder focus:outline-none focus:border-lightAccent dark:focus:border-darkAccent text-sm" />
           </div>
 
           <!-- Interest Checkboxes -->
           <div class="space-y-3">
-            <span class="block text-xs uppercase tracking-wider text-lightMuted dark:text-darkMuted font-medium">I’m interested in:</span>
+            <span class="block text-xs uppercase tracking-wider text-lightMuted dark:text-darkMuted font-medium">I’m
+              interested in:</span>
             <div class="grid sm:grid-cols-2 gap-3 text-sm">
-              <label class="flex items-center gap-3 p-3 rounded-xl border border-lightBorder dark:border-darkBorder hover:border-lightAccent dark:hover:border-darkAccent cursor-pointer transition-colors">
-                <input type="checkbox" name="interests" value="Weekly Tuesday Gatherings" class="accent-[#9A7B4F] w-4 h-4" />
+              <label
+                class="flex items-center gap-3 p-3 rounded-xl border border-lightBorder dark:border-darkBorder hover:border-lightAccent dark:hover:border-darkAccent cursor-pointer transition-colors">
+                <input type="checkbox" name="interests" value="Weekly Tuesday Gatherings"
+                  class="accent-[#9A7B4F] w-4 h-4" />
                 <span>Weekly Tuesday Gatherings</span>
               </label>
-              <label class="flex items-center gap-3 p-3 rounded-xl border border-lightBorder dark:border-darkBorder hover:border-lightAccent dark:hover:border-darkAccent cursor-pointer transition-colors">
+              <label
+                class="flex items-center gap-3 p-3 rounded-xl border border-lightBorder dark:border-darkBorder hover:border-lightAccent dark:hover:border-darkAccent cursor-pointer transition-colors">
                 <input type="checkbox" name="interests" value="Small Groups" class="accent-[#9A7B4F] w-4 h-4" />
                 <span>Small Groups</span>
               </label>
-              <label class="flex items-center gap-3 p-3 rounded-xl border border-lightBorder dark:border-darkBorder hover:border-lightAccent dark:hover:border-darkAccent cursor-pointer transition-colors">
-                <input type="checkbox" name="interests" value="Eucharistic Adoration & Prayer" class="accent-[#9A7B4F] w-4 h-4" />
+              <label
+                class="flex items-center gap-3 p-3 rounded-xl border border-lightBorder dark:border-darkBorder hover:border-lightAccent dark:hover:border-darkAccent cursor-pointer transition-colors">
+                <input type="checkbox" name="interests" value="Eucharistic Adoration & Prayer"
+                  class="accent-[#9A7B4F] w-4 h-4" />
                 <span>Eucharistic Adoration & Prayer</span>
               </label>
-              <label class="flex items-center gap-3 p-3 rounded-xl border border-lightBorder dark:border-darkBorder hover:border-lightAccent dark:hover:border-darkAccent cursor-pointer transition-colors">
+              <label
+                class="flex items-center gap-3 p-3 rounded-xl border border-lightBorder dark:border-darkBorder hover:border-lightAccent dark:hover:border-darkAccent cursor-pointer transition-colors">
                 <input type="checkbox" name="interests" value="Service Projects" class="accent-[#9A7B4F] w-4 h-4" />
                 <span>Service Projects</span>
               </label>
-              <label class="flex items-center gap-3 p-3 rounded-xl border border-lightBorder dark:border-darkBorder hover:border-lightAccent dark:hover:border-darkAccent cursor-pointer transition-colors">
-                <input type="checkbox" name="interests" value="Retreats & Pilgrimages" class="accent-[#9A7B4F] w-4 h-4" />
+              <label
+                class="flex items-center gap-3 p-3 rounded-xl border border-lightBorder dark:border-darkBorder hover:border-lightAccent dark:hover:border-darkAccent cursor-pointer transition-colors">
+                <input type="checkbox" name="interests" value="Retreats & Pilgrimages"
+                  class="accent-[#9A7B4F] w-4 h-4" />
                 <span>Retreats & Pilgrimages</span>
               </label>
-              <label class="flex items-center gap-3 p-3 rounded-xl border border-lightBorder dark:border-darkBorder hover:border-lightAccent dark:hover:border-darkAccent cursor-pointer transition-colors">
+              <label
+                class="flex items-center gap-3 p-3 rounded-xl border border-lightBorder dark:border-darkBorder hover:border-lightAccent dark:hover:border-darkAccent cursor-pointer transition-colors">
                 <input type="checkbox" name="interests" value="Social Outings" class="accent-[#9A7B4F] w-4 h-4" />
                 <span>Social Outings</span>
               </label>
-              <label class="flex items-center gap-3 p-3 rounded-xl border border-lightBorder dark:border-darkBorder hover:border-lightAccent dark:hover:border-darkAccent cursor-pointer transition-colors sm:col-span-2">
-                <input type="checkbox" name="interests" value="Music & Hospitality Team" class="accent-[#9A7B4F] w-4 h-4" />
+              <label
+                class="flex items-center gap-3 p-3 rounded-xl border border-lightBorder dark:border-darkBorder hover:border-lightAccent dark:hover:border-darkAccent cursor-pointer transition-colors sm:col-span-2">
+                <input type="checkbox" name="interests" value="Music & Hospitality Team"
+                  class="accent-[#9A7B4F] w-4 h-4" />
                 <span>Music & Hospitality Team</span>
               </label>
             </div>
           </div>
 
           <div class="space-y-1.5">
-            <label for="notes" class="block text-xs uppercase tracking-wider text-lightMuted dark:text-darkMuted font-medium">Message / Notes</label>
-            <textarea id="notes" name="notes" rows="3" placeholder="Questions, prayer intentions, or anything you'd like us to know..." class="w-full px-4 py-3 rounded-xl bg-lightCard/60 dark:bg-darkBg border border-lightBorder dark:border-darkBorder focus:outline-none focus:border-lightAccent dark:focus:border-darkAccent text-sm"></textarea>
+            <label for="notes"
+              class="block text-xs uppercase tracking-wider text-lightMuted dark:text-darkMuted font-medium">Message /
+              Notes</label>
+            <textarea id="notes" name="notes" rows="3"
+              placeholder="Questions, prayer intentions, or anything you'd like us to know..."
+              class="w-full px-4 py-3 rounded-xl bg-lightCard/60 dark:bg-darkBg border border-lightBorder dark:border-darkBorder focus:outline-none focus:border-lightAccent dark:focus:border-darkAccent text-sm"></textarea>
           </div>
 
           <!-- Actions -->
           <div class="pt-2 flex flex-col sm:flex-row items-center gap-3">
-            <button type="submit" id="submit-btn" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-lightInk text-lightBg dark:bg-darkInk dark:text-darkBg hover:bg-lightAccent dark:hover:bg-darkAccent transition-colors text-sm font-medium tracking-wide">
+            <button type="submit" id="submit-btn"
+              class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-lightInk text-lightBg dark:bg-darkInk dark:text-darkBg hover:bg-lightAccent dark:hover:bg-darkAccent transition-colors text-sm font-medium tracking-wide">
               Send Interest Form
-            </button>
-            <button type="button" onclick="downloadFormAsExcel()" class="w-full sm:w-auto px-6 py-3.5 rounded-full border border-lightBorder dark:border-darkBorder text-lightMuted dark:text-darkMuted hover:text-lightInk dark:hover:text-darkInk hover:border-lightAccent dark:hover:border-darkAccent transition-colors text-xs font-medium tracking-wide">
-              Download as Excel (.xlsx)
             </button>
           </div>
 
@@ -582,22 +691,29 @@
         <div class="md:col-span-5 space-y-3">
           <span class="font-serif text-3xl font-semibold text-lightInk dark:text-darkInk">Coram Deo</span>
           <p class="text-sm text-lightMuted dark:text-darkMuted max-w-sm leading-relaxed">
-            Catholic Young Adults (Ages 18–30) at Resurrection Catholic Church · Campisi Center · 333 Terrace Way, Lakeland, FL 33813.
+            Catholic Young Adults (Ages 18–30) at Resurrection Catholic Church · Campisi Center · 333 Terrace Way,
+            Lakeland, FL 33813.
           </p>
         </div>
 
         <div class="md:col-span-4 space-y-2 text-sm">
-          <p class="text-xs uppercase tracking-widest text-lightAccent dark:text-darkAccent font-medium mb-3">Contact</p>
+          <p class="text-xs uppercase tracking-widest text-lightAccent dark:text-darkAccent font-medium mb-3">Contact
+          </p>
           <p class="text-lightInk dark:text-darkInk font-medium">Dominic Stross</p>
           <p class="text-lightMuted dark:text-darkMuted">Director of Coram Deo Young Adults</p>
-          <p><a href="mailto:dominicstross@gmail.com" class="text-lightMuted dark:text-darkMuted hover:text-lightAccent dark:hover:text-darkAccent transition-colors">dominicstross@gmail.com</a></p>
-          <p><a href="tel:8636463556" class="text-lightMuted dark:text-darkMuted hover:text-lightAccent dark:hover:text-darkAccent transition-colors">(863) 646-3556</a></p>
+          <p><a href="mailto:dominicstross@gmail.com"
+              class="text-lightMuted dark:text-darkMuted hover:text-lightAccent dark:hover:text-darkAccent transition-colors">dominicstross@gmail.com</a>
+          </p>
+          <p><a href="tel:8636463556"
+              class="text-lightMuted dark:text-darkMuted hover:text-lightAccent dark:hover:text-darkAccent transition-colors">(863)
+              646-3556</a></p>
         </div>
 
         <div class="md:col-span-3 space-y-2 text-sm">
           <p class="text-xs uppercase tracking-widest text-lightAccent dark:text-darkAccent font-medium mb-3">Follow</p>
           <p>
-            <a href="https://www.instagram.com/coramdeolakeland/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-lightMuted dark:text-darkMuted hover:text-lightAccent dark:hover:text-darkAccent transition-colors">
+            <a href="https://www.instagram.com/coramdeolakeland/" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 text-lightMuted dark:text-darkMuted hover:text-lightAccent dark:hover:text-darkAccent transition-colors">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
                 <rect x="2" y="2" width="20" height="20" rx="5"></rect>
                 <circle cx="12" cy="12" r="4"></circle>
@@ -609,126 +725,12 @@
         </div>
       </div>
 
-      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-lightMuted dark:text-darkMuted">
+      <div
+        class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-lightMuted dark:text-darkMuted">
         <p>© 2026 Coram Deo Young Adults · Lakeland, FL. All rights reserved.</p>
-        <button onclick="openRepoModal('md')" class="underline underline-offset-4 hover:text-lightInk dark:hover:text-darkInk transition-colors">
-          Repo & Admin Guide
-        </button>
       </div>
     </div>
   </footer>
-
-  <!-- ===================================================================== -->
-  <!-- REPO & ADMIN GUIDE MODAL                                              -->
-  <!-- ===================================================================== -->
-  <div id="repo-modal" class="hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-4">
-    <div class="w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-2xl bg-lightBg dark:bg-darkCard border border-lightBorder dark:border-darkBorder p-6 sm:p-8 shadow-2xl space-y-6">
-      <div class="flex items-start justify-between border-b border-lightBorder dark:border-darkBorder pb-4">
-        <div>
-          <p class="text-xs uppercase tracking-widest text-lightAccent dark:text-darkAccent font-medium">GitHub Pages Management</p>
-          <h3 class="font-serif text-3xl font-medium text-lightInk dark:text-darkInk">Repo & Admin Guide</h3>
-        </div>
-        <button onclick="closeRepoModal()" aria-label="Close modal" class="p-2 rounded-full border border-lightBorder dark:border-darkBorder hover:border-lightAccent dark:hover:border-darkAccent">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
-          </svg>
-        </button>
-      </div>
-
-      <!-- Modal Tabs -->
-      <div class="flex gap-6 border-b border-lightBorder dark:border-darkBorder text-sm">
-        <button onclick="switchModalTab('excel')" id="mtab-excel" class="pb-2.5 font-medium tab-active">1. Excel Templates</button>
-        <button onclick="switchModalTab('md')" id="mtab-md" class="pb-2.5 font-medium text-lightMuted dark:text-darkMuted">2. content.md Template</button>
-        <button onclick="switchModalTab('setup')" id="mtab-setup" class="pb-2.5 font-medium text-lightMuted dark:text-darkMuted">3. Formspree & Flags</button>
-      </div>
-
-      <!-- Tab: Excel Templates -->
-      <div id="mpanel-excel" class="space-y-4 text-sm">
-        <p class="text-lightMuted dark:text-darkMuted leading-relaxed">
-          Download the starter Excel spreadsheets below. Save them to your GitHub repo inside a <code class="px-1.5 py-0.5 rounded bg-lightCard dark:bg-darkBg text-xs">/data/</code> folder so any non-technical team member can edit them in Microsoft Excel and push updates.
-        </p>
-        <div class="grid sm:grid-cols-2 gap-4 pt-2">
-          <div class="p-5 rounded-xl bg-lightCard dark:bg-darkBg border border-lightBorder dark:border-darkBorder space-y-3">
-            <h4 class="font-serif text-xl font-medium">announcements.xlsx</h4>
-            <p class="text-xs text-lightMuted dark:text-darkMuted">
-              Columns: ID, Title, Date, Category, Priority, ActionLabel, ActionTarget, Summary
-            </p>
-            <button onclick="downloadStarterExcel('announcements')" class="px-4 py-2 rounded-full bg-lightInk text-lightBg dark:bg-darkInk dark:text-darkBg text-xs font-medium hover:bg-lightAccent dark:hover:bg-darkAccent transition-colors">
-              Download announcements.xlsx
-            </button>
-          </div>
-          <div class="p-5 rounded-xl bg-lightCard dark:bg-darkBg border border-lightBorder dark:border-darkBorder space-y-3">
-            <h4 class="font-serif text-xl font-medium">schedule.xlsx</h4>
-            <p class="text-xs text-lightMuted dark:text-darkMuted">
-              Columns: ID, Title, Date, StartTime, EndTime, Category, Location, Host, Pillar, Description
-            </p>
-            <button onclick="downloadStarterExcel('schedule')" class="px-4 py-2 rounded-full bg-lightInk text-lightBg dark:bg-darkInk dark:text-darkBg text-xs font-medium hover:bg-lightAccent dark:hover:bg-darkAccent transition-colors">
-              Download schedule.xlsx
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <!-- Tab: content.md Template -->
-      <div id="mpanel-md" class="hidden space-y-3 text-sm">
-        <div class="flex items-center justify-between">
-          <p class="text-lightMuted dark:text-darkMuted">Save this as <code class="px-1.5 py-0.5 rounded bg-lightCard dark:bg-darkBg text-xs">data/content.md</code> in your GitHub repo:</p>
-          <button onclick="copyContentMd()" id="copy-md-btn" class="px-3.5 py-1.5 rounded-full border border-lightBorder dark:border-darkBorder text-xs hover:border-lightAccent dark:hover:border-darkAccent">
-            Copy Markdown
-          </button>
-        </div>
-        <pre id="content-md-template" class="p-4 rounded-xl bg-lightCard dark:bg-darkBg border border-lightBorder dark:border-darkBorder overflow-x-auto text-xs leading-relaxed text-lightInk dark:text-darkInk"># Coram Deo Young Adults
-Subtitle: Catholic Young Adults · Lakeland, FL · Ages 18–30
-Tagline: Know God. Love God. Live in His Presence.
-Meeting: Tuesdays at 7:00 PM · Campisi Center
-Address: Resurrection Catholic Church, 333 Terrace Way, Lakeland, FL 33813
-
-## Purpose
-Created to live Coram Deo — in the presence of God in all things — by pursuing knowledge of Him, growing in closeness with Him, and building community in Him.
-
-## Mission
-We aspire to be a generation of young adults who encounter the presence of God in every aspect of life, are formed by truth, rooted in prayer, and united as the Body of Christ — transforming the world through His love.
-
-## Pillars
-- 01. Knowledge of God (1 Corinthians 2:5)
-- 02. Closeness with God (James 4:8)
-- 03. Community in God (Matthew 18:20)
-
-## Contact
-Director: Dominic Stross
-Email: dominicstross@gmail.com
-Phone: (863) 646-3556
-Instagram: @coramdeolakeland
-
-## Images
-HeroImage: ./images/hero_coram_deo.jpg
-PrayerImage: ./images/formation_prayer.jpg
-CommunityImage: ./images/community_table.jpg</pre>
-      </div>
-
-      <!-- Tab: Formspree & Feature Flags -->
-      <div id="mpanel-setup" class="hidden space-y-4 text-sm text-lightMuted dark:text-darkMuted leading-relaxed">
-        <div class="p-4 rounded-xl bg-lightCard dark:bg-darkBg border border-lightBorder dark:border-darkBorder space-y-2">
-          <h4 class="font-medium text-lightInk dark:text-darkInk">1. Emailing Form Submissions to dominicstross@gmail.com</h4>
-          <ol class="list-decimal list-inside space-y-1 text-xs">
-            <li>Go to <strong>formspree.io</strong> and create a free account using <code class="text-lightInk dark:text-darkInk">dominicstross@gmail.com</code>.</li>
-            <li>Create a new form and copy its endpoint URL (looks like <code class="text-lightInk dark:text-darkInk">https://formspree.io/f/xyzwabcd</code>).</li>
-            <li>Open <code class="text-lightInk dark:text-darkInk">index.html</code> and paste it into <code class="text-lightInk dark:text-darkInk">FORMSPREE_ENDPOINT</code> inside <code class="text-lightInk dark:text-darkInk">SITE_CONFIG</code>.</li>
-            <li>Optional: In Formspree settings, enable Google Sheets export for an always-updated spreadsheet.</li>
-          </ol>
-        </div>
-
-        <div class="p-4 rounded-xl bg-lightCard dark:bg-darkBg border border-lightBorder dark:border-darkBorder space-y-2">
-          <h4 class="font-medium text-lightInk dark:text-darkInk">2. Unhiding Small Groups & Media Library</h4>
-          <p class="text-xs">
-            Inside <code class="text-lightInk dark:text-darkInk">window.SITE_CONFIG</code> at the top of <code class="text-lightInk dark:text-darkInk">index.html</code>, change either flag from <code class="text-lightInk dark:text-darkInk">false</code> to <code class="text-lightInk dark:text-darkInk">true</code>:
-          </p>
-          <pre class="text-xs bg-lightBg dark:bg-darkCard p-2.5 rounded-lg border border-lightBorder dark:border-darkBorder">SHOW_SMALL_GROUPS: true,
-SHOW_MEDIA_LIBRARY: true,</pre>
-        </div>
-      </div>
-    </div>
-  </div>
 
   <!-- ===================================================================== -->
   <!-- APPLICATION LOGIC                                                     -->
@@ -741,10 +743,10 @@ SHOW_MEDIA_LIBRARY: true,</pre>
         lead: 'Intentional relationships that carry beyond a single Tuesday evening.',
         pillar: 'Community in God',
         practices: [
-          { title: 'Weekly Small Groups', detail: 'Gather once a week to discuss Scripture, share life honestly, and foster lasting friendships.' },
-          { title: 'Monthly Social Gatherings', detail: 'Relaxed dinners, coffee nights, and Lakeland outings built to welcome new and returning members.' },
-          { title: 'Service Projects', detail: 'Serving our local parish and neighborhood together through shared action and purpose.' },
-          { title: 'Peer Mentoring', detail: 'Accountability partnerships supporting young adults through college, work, and vocational discernment.' },
+          {title: 'Weekly Small Groups', detail: 'Gather once a week to discuss Scripture, share life honestly, and foster lasting friendships.'},
+          {title: 'Monthly Social Gatherings', detail: 'Relaxed dinners, coffee nights, and Lakeland outings built to welcome new and returning members.'},
+          {title: 'Service Projects', detail: 'Serving our local parish and neighborhood together through shared action and purpose.'},
+          {title: 'Peer Mentoring', detail: 'Accountability partnerships supporting young adults through college, work, and vocational discernment.'},
         ],
       },
       faith: {
@@ -752,10 +754,10 @@ SHOW_MEDIA_LIBRARY: true,</pre>
         lead: 'Grounded teaching rooted in Scripture, the Catechism, and Catholic tradition.',
         pillar: 'Knowledge of God',
         practices: [
-          { title: 'Talks & Q&A Nights', detail: 'Regular conversations with priests, deacons, and theologians on core Church teachings.' },
-          { title: 'Scripture Studies & Book Clubs', detail: 'Guided reading groups to deepen fluency in the Bible and enduring spiritual classics.' },
-          { title: 'Apologetics Workshops', detail: 'Equipping young adults to articulate faith thoughtfully and answer tough contemporary questions.' },
-          { title: 'Catechism & Encyclicals', detail: 'Primary Church sources guiding every teaching series with clarity and fidelity.' },
+          {title: 'Talks & Q&A Nights', detail: 'Regular conversations with priests, deacons, and theologians on core Church teachings.'},
+          {title: 'Scripture Studies & Book Clubs', detail: 'Guided reading groups to deepen fluency in the Bible and enduring spiritual classics.'},
+          {title: 'Apologetics Workshops', detail: 'Equipping young adults to articulate faith thoughtfully and answer tough contemporary questions.'},
+          {title: 'Catechism & Encyclicals', detail: 'Primary Church sources guiding every teaching series with clarity and fidelity.'},
         ],
       },
       spiritual: {
@@ -763,10 +765,10 @@ SHOW_MEDIA_LIBRARY: true,</pre>
         lead: 'Unrushed space to encounter Christ directly in prayer and the sacraments.',
         pillar: 'Closeness with God',
         practices: [
-          { title: 'Silent Prayer & Adoration', detail: 'Dedicated evenings of Eucharistic adoration cultivating stillness and personal encounter.' },
-          { title: 'Sacramental Life', detail: 'Encouraging regular Confession and reception of the Eucharist as anchors of daily renewal.' },
-          { title: 'Prayer Traditions', detail: 'Hands-on formation in the Rosary, Lectio Divina, and the Liturgy of the Hours.' },
-          { title: 'Retreats & Pilgrimages', detail: 'Seasonal days of recollection and pilgrimage creating space for reflection and discernment.' },
+          {title: 'Silent Prayer & Adoration', detail: 'Dedicated evenings of Eucharistic adoration cultivating stillness and personal encounter.'},
+          {title: 'Sacramental Life', detail: 'Encouraging regular Confession and reception of the Eucharist as anchors of daily renewal.'},
+          {title: 'Prayer Traditions', detail: 'Hands-on formation in the Rosary, Lectio Divina, and the Liturgy of the Hours.'},
+          {title: 'Retreats & Pilgrimages', detail: 'Seasonal days of recollection and pilgrimage creating space for reflection and discernment.'},
         ],
       },
     };
@@ -885,10 +887,9 @@ SHOW_MEDIA_LIBRARY: true,</pre>
     function renderAnnouncements() {
       const categories = ['All', ...new Set(announcementsData.map(a => a.Category))];
       document.getElementById('announcement-filters').innerHTML = categories.map(cat => `
-        <button onclick="setAnnFilter('${cat}')" class="px-4 py-1.5 rounded-full text-xs font-medium border transition-colors ${
-          activeAnnCategory === cat
-            ? 'bg-lightInk text-lightBg border-lightInk dark:bg-darkInk dark:text-darkBg dark:border-darkInk'
-            : 'border-lightBorder dark:border-darkBorder text-lightMuted dark:text-darkMuted hover:border-lightAccent dark:hover:border-darkAccent'
+        <button onclick="setAnnFilter('${cat}')" class="px-4 py-1.5 rounded-full text-xs font-medium border transition-colors ${activeAnnCategory === cat
+          ? 'bg-lightInk text-lightBg border-lightInk dark:bg-darkInk dark:text-darkBg dark:border-darkInk'
+          : 'border-lightBorder dark:border-darkBorder text-lightMuted dark:text-darkMuted hover:border-lightAccent dark:hover:border-darkAccent'
         }">
           ${cat}
         </button>
@@ -921,7 +922,7 @@ SHOW_MEDIA_LIBRARY: true,</pre>
         </article>
       `).join('');
     }
-    window.setAnnFilter = function(cat) {
+    window.setAnnFilter = function (cat) {
       activeAnnCategory = cat;
       renderAnnouncements();
     };
@@ -931,10 +932,9 @@ SHOW_MEDIA_LIBRARY: true,</pre>
     function renderSchedule() {
       const pillars = ['All', ...new Set(scheduleData.map(e => e.Pillar))];
       document.getElementById('schedule-filters').innerHTML = pillars.map(p => `
-        <button onclick="setScheduleFilter('${p}')" class="px-4 py-1.5 rounded-full text-xs font-medium border transition-colors ${
-          activePillarFilter === p
-            ? 'bg-lightInk text-lightBg border-lightInk dark:bg-darkInk dark:text-darkBg dark:border-darkInk'
-            : 'border-lightBorder dark:border-darkBorder text-lightMuted dark:text-darkMuted hover:border-lightAccent dark:hover:border-darkAccent'
+        <button onclick="setScheduleFilter('${p}')" class="px-4 py-1.5 rounded-full text-xs font-medium border transition-colors ${activePillarFilter === p
+          ? 'bg-lightInk text-lightBg border-lightInk dark:bg-darkInk dark:text-darkBg dark:border-darkInk'
+          : 'border-lightBorder dark:border-darkBorder text-lightMuted dark:text-darkMuted hover:border-lightAccent dark:hover:border-darkAccent'
         }">
           ${p}
         </button>
@@ -964,7 +964,7 @@ SHOW_MEDIA_LIBRARY: true,</pre>
         </article>
       `).join('');
     }
-    window.setScheduleFilter = function(p) {
+    window.setScheduleFilter = function (p) {
       activePillarFilter = p;
       renderSchedule();
     };
@@ -975,7 +975,7 @@ SHOW_MEDIA_LIBRARY: true,</pre>
         const res = await fetch(url);
         if (!res.ok) return;
         const buf = await res.arrayBuffer();
-        const wb = XLSX.read(buf, { type: 'array' });
+        const wb = XLSX.read(buf, {type: 'array'});
         const ws = wb.Sheets[wb.SheetNames[0]];
         const rows = XLSX.utils.sheet_to_json(ws);
         if (rows && rows.length > 0) onLoaded(rows);
@@ -984,38 +984,8 @@ SHOW_MEDIA_LIBRARY: true,</pre>
       }
     }
 
-    // 6. Excel Template Downloads via SheetJS
-    window.downloadStarterExcel = function(type) {
-      const data = type === 'announcements' ? announcementsData : scheduleData;
-      const fileName = type === 'announcements' ? 'announcements.xlsx' : 'schedule.xlsx';
-      const ws = XLSX.utils.json_to_sheet(data);
-      const wb = XLSX.utils.book_new();
-      XLSX.utils.book_append_sheet(wb, ws, type === 'announcements' ? 'Announcements' : 'Schedule');
-      XLSX.writeFile(wb, fileName);
-    };
-
-    window.downloadFormAsExcel = function() {
-      const form = document.getElementById('interest-form');
-      const formData = new FormData(form);
-      const interests = formData.getAll('interests').join('; ');
-      const row = [{
-        Timestamp: new Date().toLocaleString(),
-        FullName: formData.get('fullName') || '',
-        Email: formData.get('email') || '',
-        Phone: formData.get('phone') || '',
-        AgeRange: formData.get('ageRange') || '',
-        Referral: formData.get('referral') || '',
-        Interests: interests,
-        Notes: formData.get('notes') || '',
-      }];
-      const ws = XLSX.utils.json_to_sheet(row);
-      const wb = XLSX.utils.book_new();
-      XLSX.utils.book_append_sheet(wb, ws, 'InterestSubmission');
-      XLSX.writeFile(wb, 'coram-deo-interest-submission.xlsx');
-    };
-
-    // 7. Form Submission Handler (Formspree + Fallback Confirmation)
-    document.getElementById('interest-form').addEventListener('submit', async function(e) {
+    // 6. Form Submission Handler (Formspree + Fallback Confirmation)
+    document.getElementById('interest-form').addEventListener('submit', async function (e) {
       e.preventDefault();
       const btn = document.getElementById('submit-btn');
       const feedback = document.getElementById('form-feedback');
@@ -1036,13 +1006,13 @@ SHOW_MEDIA_LIBRARY: true,</pre>
           const res = await fetch(endpoint, {
             method: 'POST',
             body: formData,
-            headers: { 'Accept': 'application/json' },
+            headers: {'Accept': 'application/json'},
           });
           if (!res.ok) throw new Error('Submission failed');
         }
         feedback.className = 'rounded-xl p-4 text-sm border border-lightAccent/40 bg-lightAccent/10 text-lightInk dark:text-darkInk';
         feedback.innerHTML = isPlaceholder
-          ? '<strong>Thank you!</strong> Your interest form was received in demo mode. To enable live emailing to <strong>dominicstross@gmail.com</strong>, paste your free Formspree ID in the Repo & Admin Guide.'
+          ? '<strong>Thank you!</strong> Your interest form was received in demo mode. Connect your Formspree ID in the GitHub repository to enable live emailing to <strong>dominicstross@gmail.com</strong>.'
           : '<strong>Thank you for reaching out!</strong> Your message has been sent to Dominic Stross. We look forward to welcoming you this Tuesday at 7:00 PM!';
         this.reset();
       } catch (err) {
@@ -1055,41 +1025,7 @@ SHOW_MEDIA_LIBRARY: true,</pre>
       }
     });
 
-    // 8. Modal & Clipboard Helpers
-    window.openRepoModal = function(tab) {
-      document.getElementById('repo-modal').classList.remove('hidden');
-      switchModalTab(tab || 'excel');
-    };
-    window.closeRepoModal = function() {
-      document.getElementById('repo-modal').classList.add('hidden');
-    };
-    window.switchModalTab = function(tab) {
-      ['excel', 'md', 'setup'].forEach(t => {
-        document.getElementById('mpanel-' + t).classList.toggle('hidden', t !== tab);
-        const btn = document.getElementById('mtab-' + t);
-        if (t === tab) {
-          btn.classList.add('tab-active');
-          btn.classList.remove('text-lightMuted', 'dark:text-darkMuted');
-        } else {
-          btn.classList.remove('tab-active');
-          btn.classList.add('text-lightMuted', 'dark:text-darkMuted');
-        }
-      });
-    };
-    window.copyContentMd = function() {
-      const text = document.getElementById('content-md-template').textContent;
-      const ta = document.createElement('textarea');
-      ta.value = text;
-      document.body.appendChild(ta);
-      ta.select();
-      document.execCommand('copy');
-      document.body.removeChild(ta);
-      const btn = document.getElementById('copy-md-btn');
-      btn.textContent = 'Copied!';
-      setTimeout(() => { btn.textContent = 'Copy Markdown'; }, 2000);
-    };
-
-    // 9. Initialization on Page Load
+    // 7. Initialization on Page Load
     document.addEventListener('DOMContentLoaded', () => {
       // Apply feature flags
       if (window.SITE_CONFIG.SHOW_SMALL_GROUPS) {
@@ -1147,4 +1083,5 @@ SHOW_MEDIA_LIBRARY: true,</pre>
     });
   </script>
 </body>
+
 </html>
