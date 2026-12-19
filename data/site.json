@@ -1,11 +1,11 @@
 {
     "hero": {
         "title": "Coram Deo Young Adults",
-        "subtitle": "Catholic Young Adults · Lakeland, FL · Ages 18–30",
+        "subtitle": "Catholic Young Adults · Lakeland, FL · Ages 18–30+",
         "tagline": "Know God. Love God. Live in His Presence.",
-        "meeting": "Tuesdays at 7:00 PM · Campisi Center",
+        "meeting": "Tuesdays at 7:00 PM · Hospitality Room",
         "address": "Resurrection Catholic Church, 333 Terrace Way, Lakeland, FL 33813",
-        "launchNote": "First launched Tuesday, October 7th · Schedule varies around holidays",
+        "launchNote": "Every Second Tuesday is a Social Outing · Schedule varies around holidays",
         "heroImage": "./images/hero_coram_deo.jpg"
     },
     "about": {
