@@ -1,5 +1,5 @@
 # Coram Deo Young Adults
-Subtitle: Catholic Young Adults · Lakeland, FL · Ages 18–30
+Subtitle: Catholic Young Adults · Lakeland, FL · Ages 18–30+
 Tagline: Know God. Love God. Live in His Presence.
 Meeting: Tuesdays at 7:00 PM · Campisi Center
 Address: Resurrection Catholic Church, 333 Terrace Way, Lakeland, FL 33813
@@ -18,7 +18,7 @@ We aspire to be a generation of young adults who encounter the presence of God i
 ## Contact
 Director: Dominic Stross
 Email: dominicstross@gmail.com
-Phone: (863) 646-3556
+Phone: (863) 409-1428
 Instagram: @coramdeolakeland
 
 ## Images
