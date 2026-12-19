@@ -4,8 +4,7 @@
 Subtitle: Catholic Young Adults · Lakeland, FL · Ages 18–30+
 Tagline: Know God. Love God. Live in His Presence.
 Meeting: Tuesdays at 7:00 PM · Hospitality Room
-Address: Resurrection Catholic Church, 333 Terrace Way, Lakeland, FL 33813
-Phone: (863) 646-3556
+Address: Resurrection Catholic Church, 333 Terrace Way, Lakeland, FL 33813 · (863) 646-3556
 LaunchNote: First launched Tuesday, October 7th 2025 · Schedule varies around holidays
 HeroImage: ./images/hero_coram_deo.jpg
 
