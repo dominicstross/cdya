@@ -933,7 +933,8 @@
     });
 
     // =========================================================
-    // 8. DAILY CATHOLIC READINGS (Universalis JSONP)
+    // =========================================================
+    // 8. DAILY CATHOLIC READINGS (Universalis JSONP + Fallback)
     // =========================================================
     let dailyReadingsItems = [];
     let currentReadingIndex = 0;
@@ -996,6 +997,7 @@
 
     // Global JSONP callback required by Universalis
     window.universalisCallback = function (data) {
+      console.log('[Readings] Universalis data received:', data);
       try {
         const dateEl = document.getElementById('readings-date');
         const feastEl = document.getElementById('readings-feast');
@@ -1008,7 +1010,6 @@
         });
         if (dateEl) dateEl.textContent = todayFormatted;
 
-        // Strip any HTML tags from the liturgical day title
         if (feastEl && data.day) {
           const tmp = document.createElement('div');
           tmp.innerHTML = data.day;
@@ -1031,9 +1032,7 @@
             text: data[c.key].text
           }));
 
-        if (!dailyReadingsItems.length) {
-          throw new Error('No reading entries returned');
-        }
+        if (!dailyReadingsItems.length) throw new Error('No reading entries returned');
 
         // Default to Gospel if present, otherwise First Reading
         const gospelIdx = dailyReadingsItems.findIndex((i) => i.shortLabel === 'Gospel');
@@ -1042,9 +1041,43 @@
         renderReadingTabs();
         renderActiveReading();
       } catch (err) {
-        showReadingsFallback();
+        console.warn('[Readings] Universalis parse error:', err);
+        tryFallbackApi();
       }
     };
+
+    async function tryFallbackApi() {
+      console.log('[Readings] Trying fallback API (lectio-api)...');
+      try {
+        const res = await fetch('https://lectio-api.org/api/v1/readings/today');
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        console.log('[Readings] Fallback data received:', data);
+
+        const feastEl = document.getElementById('readings-feast');
+        if (feastEl && (data.title || data.feast || data.date)) {
+          feastEl.textContent = data.title || data.feast || data.date;
+        }
+
+        const list = data.readings || data.data || [];
+        if (Array.isArray(list) && list.length) {
+          dailyReadingsItems = list.map((r, i) => ({
+            shortLabel: r.type || r.label || `Reading ${i + 1}`,
+            label: r.type || r.label || `Reading ${i + 1}`,
+            source: r.citation || r.reference || r.source || '',
+            text: r.text || r.content || ''
+          }));
+          currentReadingIndex = 0;
+          renderReadingTabs();
+          renderActiveReading();
+          return;
+        }
+        throw new Error('Unexpected fallback structure');
+      } catch (err) {
+        console.warn('[Readings] Fallback API failed:', err);
+        showReadingsFallback();
+      }
+    }
 
     function showReadingsFallback() {
       const feastEl = document.getElementById('readings-feast');
@@ -1070,9 +1103,20 @@
       const script = document.createElement('script');
       script.src = `https://universalis.com/USA/${dateCode}/jsonpmass.js`;
       script.async = true;
-      script.onerror = showReadingsFallback;
+      script.onerror = () => {
+        console.warn('[Readings] Universalis script failed to load. Trying fallback...');
+        tryFallbackApi();
+      };
       document.body.appendChild(script);
+
+      // Safety timeout in case Universalis hangs silently
+      setTimeout(() => {
+        if (!dailyReadingsItems.length) {
+          tryFallbackApi();
+        }
+      }, 4000);
     }
+
     // Boot
     loadSiteContent();
     loadAnnouncements();
