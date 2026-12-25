@@ -927,6 +927,147 @@
       }
     });
 
+    // =========================================================
+    // 8. DAILY CATHOLIC READINGS (Universalis JSONP)
+    // =========================================================
+    let dailyReadingsItems = [];
+    let currentReadingIndex = 0;
+
+    function formatTodayForUniversalis() {
+      const now = new Date();
+      const y = now.getFullYear();
+      const m = String(now.getMonth() + 1).padStart(2, '0');
+      const d = String(now.getDate()).padStart(2, '0');
+      return `${y}${m}${d}`;
+    }
+
+    function formatUsccbDateLink() {
+      const now = new Date();
+      const mm = String(now.getMonth() + 1).padStart(2, '0');
+      const dd = String(now.getDate()).padStart(2, '0');
+      const yy = String(now.getFullYear()).slice(-2);
+      return `https://bible.usccb.org/bible/readings/${mm}${dd}${yy}.cfm`;
+    }
+
+    function cleanReadingHtml(rawHtml) {
+      if (!rawHtml) return '';
+      return rawHtml
+        .replace(/<a[^>]*>(.*?)<\/a>/gi, '$1')
+        .replace(/style="[^"]*"/gi, '')
+        .replace(/class="[^"]*"/gi, '');
+    }
+
+    function renderReadingTabs() {
+      const tabsWrap = document.getElementById('readings-tabs');
+      if (!tabsWrap) return;
+
+      tabsWrap.innerHTML = dailyReadingsItems.map((item, i) => `
+    <button type="button" data-ridx="${i}"
+      class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors ${i === currentReadingIndex
+          ? 'bg-sand-900 text-sand-50 dark:bg-sand-100 dark:text-sand-950'
+          : 'text-sand-600 dark:text-sand-300 hover:text-sand-950 dark:hover:text-sand-50'
+        }">
+      ${item.shortLabel}
+    </button>
+  `).join('');
+
+      tabsWrap.querySelectorAll('button').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentReadingIndex = Number(btn.dataset.ridx);
+          renderReadingTabs();
+          renderActiveReading();
+        });
+      });
+    }
+
+    function renderActiveReading() {
+      const item = dailyReadingsItems[currentReadingIndex];
+      if (!item) return;
+
+      document.getElementById('reading-label').textContent = item.label;
+      document.getElementById('reading-citation').textContent = item.source || item.label;
+      document.getElementById('reading-body').innerHTML = cleanReadingHtml(item.text);
+    }
+
+    // Global JSONP callback required by Universalis
+    window.universalisCallback = function (data) {
+      try {
+        const dateEl = document.getElementById('readings-date');
+        const feastEl = document.getElementById('readings-feast');
+
+        const todayFormatted = new Date().toLocaleDateString('en-US', {
+          weekday: 'long',
+          month: 'long',
+          day: 'numeric',
+          year: 'numeric'
+        });
+        if (dateEl) dateEl.textContent = todayFormatted;
+
+        // Strip any HTML tags from the liturgical day title
+        if (feastEl && data.day) {
+          const tmp = document.createElement('div');
+          tmp.innerHTML = data.day;
+          feastEl.textContent = tmp.textContent.trim();
+        }
+
+        const candidates = [
+          { key: 'Mass_R1', shortLabel: 'First Reading', label: 'First Reading' },
+          { key: 'Mass_Ps', shortLabel: 'Psalm', label: 'Responsorial Psalm' },
+          { key: 'Mass_R2', shortLabel: 'Second Reading', label: 'Second Reading' },
+          { key: 'Mass_G', shortLabel: 'Gospel', label: 'Holy Gospel' }
+        ];
+
+        dailyReadingsItems = candidates
+          .filter((c) => data[c.key] && data[c.key].text)
+          .map((c) => ({
+            shortLabel: c.shortLabel,
+            label: c.label,
+            source: data[c.key].source || '',
+            text: data[c.key].text
+          }));
+
+        if (!dailyReadingsItems.length) {
+          throw new Error('No reading entries returned');
+        }
+
+        // Default to Gospel if present, otherwise First Reading
+        const gospelIdx = dailyReadingsItems.findIndex((i) => i.shortLabel === 'Gospel');
+        currentReadingIndex = gospelIdx !== -1 ? gospelIdx : 0;
+
+        renderReadingTabs();
+        renderActiveReading();
+      } catch (err) {
+        showReadingsFallback();
+      }
+    };
+
+    function showReadingsFallback() {
+      const feastEl = document.getElementById('readings-feast');
+      const bodyEl = document.getElementById('reading-body');
+      const link = formatUsccbDateLink();
+
+      if (feastEl) feastEl.textContent = 'View today’s Catholic Mass readings';
+      if (bodyEl) {
+        bodyEl.innerHTML = `
+      <p class="text-sm font-sans text-sand-600 dark:text-sand-300 leading-relaxed">
+        Today’s readings could not be loaded automatically right now. You can read them directly at
+        <a href="${link}" target="_blank" rel="noopener" class="underline decoration-sand-400">bible.usccb.org</a>.
+      </p>
+    `;
+      }
+    }
+
+    function loadDailyReadings() {
+      const usccbLink = document.getElementById('readings-usccb-link');
+      if (usccbLink) usccbLink.href = formatUsccbDateLink();
+
+      const dateCode = formatTodayForUniversalis();
+      const script = document.createElement('script');
+      script.src = `https://universalis.com/USA/${dateCode}/jsonpmass.js`;
+      script.async = true;
+      script.onerror = showReadingsFallback;
+      document.body.appendChild(script);
+    }
     // Boot
     loadSiteContent();
     loadAnnouncements();
