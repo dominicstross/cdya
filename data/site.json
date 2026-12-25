@@ -15,6 +15,14 @@
     "pillars": [
         {
             "index": "01.",
+            "name": "Community in God",
+            "scriptureRef": "Matthew 18:20",
+            "quote": "For where two or three are gathered in my name, there am I in the midst of them.",
+            "summary": "Building authentic, Christ-centered friendships—walking together as the Body of Christ so our community reflects the presence of God.",
+            "detail": "In a world that often feels disconnected, we foster belonging and unity. As we walk together, we strengthen one another, become better neighbors, and reflect God’s love to Lakeland through hospitality and service."
+        },
+        {
+            "index": "02.",
             "name": "Knowledge of God",
             "scriptureRef": "1 Corinthians 2:5",
             "quote": "That your faith may not rest in the wisdom of men but in the power of God.",
@@ -22,20 +30,12 @@
             "detail": "Many of us received faith formation as children—through school, parish programs, or family life. Yet as young adults, learning about God cannot end with graduation. By pursuing wisdom together, we gain clarity and confidence to live faithfully and share truth with others."
         },
         {
-            "index": "02.",
+            "index": "03.",
             "name": "Closeness with God",
             "scriptureRef": "James 4:8",
             "quote": "Draw near to God, and he will draw near to you.",
             "summary": "Cultivating a deep, personal relationship with Christ through prayer, the sacraments, and daily devotion in every joyful or difficult season.",
             "detail": "Coram Deo reminds us that God is not distant but intimately close. Learning to fall in love with God anchors our hope and peace, guiding decisions and grounding our vocation in His enduring presence."
-        },
-        {
-            "index": "03.",
-            "name": "Community in God",
-            "scriptureRef": "Matthew 18:20",
-            "quote": "For where two or three are gathered in my name, there am I in the midst of them.",
-            "summary": "Building authentic, Christ-centered friendships—walking together as the Body of Christ so our community reflects the presence of God.",
-            "detail": "In a world that often feels disconnected, we foster belonging and unity. As we walk together, we strengthen one another, become better neighbors, and reflect God’s love to Lakeland through hospitality and service."
         }
     ],
     "formationTracks": [
