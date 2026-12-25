@@ -76,6 +76,7 @@
         <a href="#announcements" class="hover:text-sand-900 dark:hover:text-sand-50 transition-colors">Announcements</a>
         <a href="#schedule" class="hover:text-sand-900 dark:hover:text-sand-50 transition-colors">Schedule</a>
         <a href="#connect" class="hover:text-sand-900 dark:hover:text-sand-50 transition-colors">Connect</a>
+        <a href="#readings" class="hover:text-sand-900 dark:hover:text-sand-50 transition-colors">Readings</a>
       </nav>
 
       <div class="flex items-center gap-3">
@@ -185,60 +186,41 @@
     <div id="formation-panel" class="grid lg:grid-cols-12 gap-10 items-start"></div>
   </section>
 
-  <!-- Daily Mass Readings (Live via Universalis JSONP) -->
-  <section id="readings"
-    class="max-w-6xl mx-auto px-6 py-20 lg:py-24 border-b border-sand-200/80 dark:border-sand-800/80">
-    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
-      <div class="space-y-2 max-w-2xl">
-        <p id="readings-date" class="text-xs uppercase tracking-[0.2em] text-sand-500 dark:text-sand-400">
-          Daily Liturgy
-        </p>
-        <h2 class="font-editorial text-4xl font-medium">Daily Mass Readings</h2>
-        <p id="readings-feast" class="font-editorial italic text-xl text-sand-600 dark:text-sand-300">
-          Loading today’s liturgical celebration...
-        </p>
-      </div>
 
-      <div class="flex flex-wrap items-center gap-3">
-        <div id="readings-tabs"
-          class="inline-flex flex-wrap p-1 rounded-full bg-sand-200/70 dark:bg-sand-900 border border-sand-200 dark:border-sand-800">
-        </div>
+
+  <!-- Main Reading Card -->
+  <article
+    class="p-8 sm:p-10 rounded-2xl bg-sand-100/70 dark:bg-sand-900/50 border border-sand-200 dark:border-sand-800 space-y-6">
+    <div
+      class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 pb-4 border-b border-sand-200/80 dark:border-sand-800/80">
+      <div>
+        <p id="reading-label" class="text-xs uppercase tracking-[0.2em] text-sand-500 dark:text-sand-400">
+          Today’s Reading
+        </p>
+        <h3 id="reading-citation" class="font-editorial text-3xl font-medium text-sand-950 dark:text-sand-50 mt-1">
+          —
+        </h3>
       </div>
+      <a id="readings-usccb-link" href="https://bible.usccb.org/daily-bible-reading" target="_blank" rel="noopener"
+        class="text-xs font-medium underline decoration-sand-300 dark:decoration-sand-700 text-sand-600 dark:text-sand-300 hover:text-sand-950 dark:hover:text-sand-50 shrink-0">
+        Read on USCCB →
+      </a>
     </div>
 
-    <!-- Main Reading Card -->
-    <article
-      class="p-8 sm:p-10 rounded-2xl bg-sand-100/70 dark:bg-sand-900/50 border border-sand-200 dark:border-sand-800 space-y-6">
-      <div
-        class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 pb-4 border-b border-sand-200/80 dark:border-sand-800/80">
-        <div>
-          <p id="reading-label" class="text-xs uppercase tracking-[0.2em] text-sand-500 dark:text-sand-400">
-            Today’s Reading
-          </p>
-          <h3 id="reading-citation" class="font-editorial text-3xl font-medium text-sand-950 dark:text-sand-50 mt-1">
-            —
-          </h3>
-        </div>
-        <a id="readings-usccb-link" href="https://bible.usccb.org/daily-bible-reading" target="_blank" rel="noopener"
-          class="text-xs font-medium underline decoration-sand-300 dark:decoration-sand-700 text-sand-600 dark:text-sand-300 hover:text-sand-950 dark:hover:text-sand-50 shrink-0">
-          Read on USCCB →
-        </a>
-      </div>
+    <div id="reading-body"
+      class="font-editorial text-xl sm:text-[1.35rem] leading-relaxed text-sand-800 dark:text-sand-200 space-y-4 max-w-3xl">
+      <p class="text-sm font-sans text-sand-500 dark:text-sand-400">Loading Scripture text...</p>
+    </div>
 
-      <div id="reading-body"
-        class="font-editorial text-xl sm:text-[1.35rem] leading-relaxed text-sand-800 dark:text-sand-200 space-y-4 max-w-3xl">
-        <p class="text-sm font-sans text-sand-500 dark:text-sand-400">Loading Scripture text...</p>
-      </div>
-
-      <div
-        class="pt-4 border-t border-sand-200/80 dark:border-sand-800/80 flex flex-wrap items-center justify-between gap-3 text-xs text-sand-500 dark:text-sand-400">
-        <span>Texts provided via Universalis · Catholic Daily Readings</span>
-        <a href="https://universalis.com/mass.htm" target="_blank" rel="noopener"
-          class="underline decoration-sand-300 dark:decoration-sand-700 hover:text-sand-900 dark:hover:text-sand-100">
-          Full Mass on Universalis
-        </a>
-      </div>
-    </article>
+    <div
+      class="pt-4 border-t border-sand-200/80 dark:border-sand-800/80 flex flex-wrap items-center justify-between gap-3 text-xs text-sand-500 dark:text-sand-400">
+      <span>Texts provided via Universalis · Catholic Daily Readings</span>
+      <a href="https://universalis.com/mass.htm" target="_blank" rel="noopener"
+        class="underline decoration-sand-300 dark:decoration-sand-700 hover:text-sand-900 dark:hover:text-sand-100">
+        Full Mass on Universalis
+      </a>
+    </div>
+  </article>
   </section>
 
   <!-- Announcements (Loaded live from ./announcements.xlsx) -->
@@ -398,186 +380,207 @@
     </div>
   </section>
 
-  <!-- Footer -->
-  <footer class="border-t border-sand-200 dark:border-sand-800 py-10">
-    <div
-      class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sand-500 dark:text-sand-400">
-      <p>© <span id="year"></span> Coram Deo Young Adults · Resurrection Catholic Church, Lakeland, FL</p>
-      <p>Know God. Love God. Live in His Presence.</p>
+  <!-- Daily Mass Readings (Live via Universalis JSONP) -->
+  <section id="readings"
+    class="max-w-6xl mx-auto px-6 py-20 lg:py-24 border-b border-sand-200/80 dark:border-sand-800/80">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+      <div class="space-y-2 max-w-2xl">
+        <p id="readings-date" class="text-xs uppercase tracking-[0.2em] text-sand-500 dark:text-sand-400">
+          Daily Liturgy
+        </p>
+        <h2 class="font-editorial text-4xl font-medium">Daily Mass Readings</h2>
+        <p id="readings-feast" class="font-editorial italic text-xl text-sand-600 dark:text-sand-300">
+          Loading today’s liturgical celebration...
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-3">
+        <div id="readings-tabs"
+          class="inline-flex flex-wrap p-1 rounded-full bg-sand-200/70 dark:bg-sand-900 border border-sand-200 dark:border-sand-800">
+        </div>
+      </div>
     </div>
-  </footer>
 
-  <script>
-    // =========================================================
-    // 1. CONFIGURATION & FEATURE FLAGS
-    // =========================================================
-    // Change DATA_SOURCE to 'markdown' if you want content.md to take priority over data/site.json
-    const DATA_SOURCE = 'json'; // 'json' (Decap CMS) or 'markdown' (content.md)
+    <!-- Footer -->
+    <footer class="border-t border-sand-200 dark:border-sand-800 py-10">
+      <div
+        class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sand-500 dark:text-sand-400">
+        <p>© <span id="year"></span> Coram Deo Young Adults · Resurrection Catholic Church, Lakeland, FL</p>
+        <p>Know God. Love God. Live in His Presence.</p>
+      </div>
+    </footer>
 
-    const FEATURE_FLAGS = {
-      showSmallGroups: false,
-      showMediaLibrary: false
-    };
+    <script>
+      // =========================================================
+      // 1. CONFIGURATION & FEATURE FLAGS
+      // =========================================================
+      // Change DATA_SOURCE to 'markdown' if you want content.md to take priority over data/site.json
+      const DATA_SOURCE = 'json'; // 'json' (Decap CMS) or 'markdown' (content.md)
 
-    const REPO_FILES = {
-      siteJson: './data/site.json',
-      markdown: './content.md',
-      announcements: './announcements.xlsx',
-      schedule: './schedule.xlsx'
-    };
+      const FEATURE_FLAGS = {
+        showSmallGroups: false,
+        showMediaLibrary: false
+      };
 
-    document.getElementById('year').textContent = new Date().getFullYear();
-    if (FEATURE_FLAGS.showSmallGroups) document.getElementById('small-groups')?.classList.remove('hidden');
-    if (FEATURE_FLAGS.showMediaLibrary) document.getElementById('media-library')?.classList.remove('hidden');
+      const REPO_FILES = {
+        siteJson: './data/site.json',
+        markdown: './content.md',
+        announcements: './announcements.xlsx',
+        schedule: './schedule.xlsx'
+      };
 
-    // =========================================================
-    // 2. DARK / LIGHT MODE (System default + manual toggle)
-    // =========================================================
-    const htmlEl = document.documentElement;
-    const savedTheme = localStorage.getItem('coram-deo-theme');
-    if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-      htmlEl.classList.add('dark');
-    }
-    document.getElementById('theme-toggle').addEventListener('click', () => {
-      htmlEl.classList.toggle('dark');
-      localStorage.setItem('coram-deo-theme', htmlEl.classList.contains('dark') ? 'dark' : 'light');
-    });
+      document.getElementById('year').textContent = new Date().getFullYear();
+      if (FEATURE_FLAGS.showSmallGroups) document.getElementById('small-groups')?.classList.remove('hidden');
+      if (FEATURE_FLAGS.showMediaLibrary) document.getElementById('media-library')?.classList.remove('hidden');
 
-    // =========================================================
-    // 3. BUILT-IN DEFAULT CONTENT (Matches data/site.json)
-    // =========================================================
-    const DEFAULT_SITE_DATA = {
-      hero: {
-        title: 'Coram Deo Young Adults',
-        subtitle: 'Catholic Young Adults · Lakeland, FL · Ages 18–30',
-        tagline: 'Know God. Love God. Live in His Presence.',
-        meeting: 'Tuesdays at 7:00 PM · Campisi Center',
-        address: 'Resurrection Catholic Church, 333 Terrace Way, Lakeland, FL 33813',
-        launchNote: 'First launched Tuesday, October 7th · Schedule varies around holidays',
-        heroImage: './images/hero_coram_deo.jpg'
-      },
-      about: {
-        purpose: 'Created to live Coram Deo — in the presence of God in all things — by pursuing knowledge of Him, growing in closeness with Him, and building community in Him.',
-        mission: 'We aspire to be a generation of young adults who encounter the presence of God in every aspect of life, are formed by truth, rooted in prayer, and united as the Body of Christ — transforming the world through His love.'
-      },
-      pillars: [
-        {
-          index: '01.',
-          name: 'Knowledge of God',
-          scriptureRef: '1 Corinthians 2:5',
-          quote: 'That your faith may not rest in the wisdom of men but in the power of God.',
-          summary: 'Growing in understanding of Scripture, Catholic teaching, and the life of the Church so every part of daily life is lived in the light of God’s presence.',
-          detail: 'Many of us received faith formation as children—through school, parish programs, or family life. Yet as young adults, learning about God cannot end with graduation. By pursuing wisdom together, we gain clarity and confidence to live faithfully and share truth with others.'
-        },
-        {
-          index: '02.',
-          name: 'Closeness with God',
-          scriptureRef: 'James 4:8',
-          quote: 'Draw near to God, and he will draw near to you.',
-          summary: 'Cultivating a deep, personal relationship with Christ through prayer, the sacraments, and daily devotion in every joyful or difficult season.',
-          detail: 'Coram Deo reminds us that God is not distant but intimately close. Learning to fall in love with God anchors our hope and peace, guiding decisions and grounding our vocation in His enduring presence.'
-        },
-        {
-          index: '03.',
-          name: 'Community in God',
-          scriptureRef: 'Matthew 18:20',
-          quote: 'For where two or three are gathered in my name, there am I in the midst of them.',
-          summary: 'Building authentic, Christ-centered friendships—walking together as the Body of Christ so our community reflects the presence of God.',
-          detail: 'In a world that often feels disconnected, we foster belonging and unity. As we walk together, we strengthen one another, become better neighbors, and reflect God’s love to Lakeland through hospitality and service.'
-        }
-      ],
-      formationTracks: [
-        {
-          label: 'Community',
-          heading: 'Community Formation',
-          lead: 'Intentional relationships that carry beyond a single Tuesday evening.',
-          pillar: 'Community in God',
-          image: './images/sermon_community_table.jpg',
-          caption: 'Fig. 01 — Weekly table fellowship and small group dialogue.',
-          practices: [
-            { title: 'Weekly Small Groups', detail: 'Gather once a week to discuss Scripture, share life honestly, and foster lasting friendships.' },
-            { title: 'Monthly Social Gatherings', detail: 'Relaxed dinners, coffee nights, and Lakeland outings built to welcome new and returning members.' },
-            { title: 'Service Projects', detail: 'Serving our local parish and neighborhood together through shared action and purpose.' },
-            { title: 'Peer Mentoring', detail: 'Accountability partnerships supporting young adults through college, work, and vocational discernment.' }
-          ]
-        },
-        {
-          label: 'Faith',
-          heading: 'Faith Formation',
-          lead: 'Grounded teaching rooted in Scripture, the Catechism, and Catholic tradition.',
-          pillar: 'Knowledge of God',
-          image: './images/sermon_sacred_scripture.jpg',
-          caption: 'Fig. 02 — Guided Scripture study and Catechism reading.',
-          practices: [
-            { title: 'Talks & Q&A Nights', detail: 'Regular conversations with priests, deacons, and theologians on core Church teachings.' },
-            { title: 'Scripture Studies & Book Clubs', detail: 'Guided reading groups to deepen fluency in the Bible and enduring spiritual classics.' },
-            { title: 'Apologetics Workshops', detail: 'Equipping young adults to articulate faith thoughtfully and answer tough contemporary questions.' },
-            { title: 'Catechism & Encyclicals', detail: 'Primary Church sources guiding every teaching series with clarity and fidelity.' }
-          ]
-        },
-        {
-          label: 'Spiritual',
-          heading: 'Spiritual Formation',
-          lead: 'Unrushed space to encounter Christ directly in prayer and the sacraments.',
-          pillar: 'Closeness with God',
-          image: './images/formation_prayer.jpg',
-          caption: 'Fig. 03 — Evening candlelit prayer and Eucharistic adoration.',
-          practices: [
-            { title: 'Silent Prayer & Adoration', detail: 'Dedicated evenings of Eucharistic adoration cultivating stillness and personal encounter.' },
-            { title: 'Sacramental Life', detail: 'Encouraging regular Confession and reception of the Eucharist as anchors of daily renewal.' },
-            { title: 'Prayer Traditions', detail: 'Hands-on formation in the Rosary, Lectio Divina, and the Liturgy of the Hours.' },
-            { title: 'Retreats & Pilgrimages', detail: 'Seasonal days of recollection and pilgrimage creating space for reflection and discernment.' }
-          ]
-        }
-      ],
-      contact: {
-        directorName: 'Dominic Stross',
-        directorRole: 'Director of Coram Deo Young Adults',
-        email: 'dominicstross@gmail.com',
-        phone: '(863) 409-1428',
-        instagramHandle: '@coramdeolakeland',
-        instagramUrl: 'https://www.instagram.com/coramdeolakeland/'
+      // =========================================================
+      // 2. DARK / LIGHT MODE (System default + manual toggle)
+      // =========================================================
+      const htmlEl = document.documentElement;
+      const savedTheme = localStorage.getItem('coram-deo-theme');
+      if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        htmlEl.classList.add('dark');
       }
-    };
+      document.getElementById('theme-toggle').addEventListener('click', () => {
+        htmlEl.classList.toggle('dark');
+        localStorage.setItem('coram-deo-theme', htmlEl.classList.contains('dark') ? 'dark' : 'light');
+      });
 
-    // =========================================================
-    // 4. RENDER SITE CONTENT
-    // =========================================================
-    let currentTrackIndex = 0;
-
-    function renderSiteContent(data) {
-      // Hero
-      if (data.hero) {
-        if (data.hero.title) {
-          document.getElementById('hero-title').textContent = data.hero.title;
-          document.title = `${data.hero.title} · Lakeland, FL`;
+      // =========================================================
+      // 3. BUILT-IN DEFAULT CONTENT (Matches data/site.json)
+      // =========================================================
+      const DEFAULT_SITE_DATA = {
+        hero: {
+          title: 'Coram Deo Young Adults',
+          subtitle: 'Catholic Young Adults · Lakeland, FL · Ages 18–30',
+          tagline: 'Know God. Love God. Live in His Presence.',
+          meeting: 'Tuesdays at 7:00 PM · Campisi Center',
+          address: 'Resurrection Catholic Church, 333 Terrace Way, Lakeland, FL 33813',
+          launchNote: 'First launched Tuesday, October 7th · Schedule varies around holidays',
+          heroImage: './images/hero_coram_deo.jpg'
+        },
+        about: {
+          purpose: 'Created to live Coram Deo — in the presence of God in all things — by pursuing knowledge of Him, growing in closeness with Him, and building community in Him.',
+          mission: 'We aspire to be a generation of young adults who encounter the presence of God in every aspect of life, are formed by truth, rooted in prayer, and united as the Body of Christ — transforming the world through His love.'
+        },
+        pillars: [
+          {
+            index: '01.',
+            name: 'Knowledge of God',
+            scriptureRef: '1 Corinthians 2:5',
+            quote: 'That your faith may not rest in the wisdom of men but in the power of God.',
+            summary: 'Growing in understanding of Scripture, Catholic teaching, and the life of the Church so every part of daily life is lived in the light of God’s presence.',
+            detail: 'Many of us received faith formation as children—through school, parish programs, or family life. Yet as young adults, learning about God cannot end with graduation. By pursuing wisdom together, we gain clarity and confidence to live faithfully and share truth with others.'
+          },
+          {
+            index: '02.',
+            name: 'Closeness with God',
+            scriptureRef: 'James 4:8',
+            quote: 'Draw near to God, and he will draw near to you.',
+            summary: 'Cultivating a deep, personal relationship with Christ through prayer, the sacraments, and daily devotion in every joyful or difficult season.',
+            detail: 'Coram Deo reminds us that God is not distant but intimately close. Learning to fall in love with God anchors our hope and peace, guiding decisions and grounding our vocation in His enduring presence.'
+          },
+          {
+            index: '03.',
+            name: 'Community in God',
+            scriptureRef: 'Matthew 18:20',
+            quote: 'For where two or three are gathered in my name, there am I in the midst of them.',
+            summary: 'Building authentic, Christ-centered friendships—walking together as the Body of Christ so our community reflects the presence of God.',
+            detail: 'In a world that often feels disconnected, we foster belonging and unity. As we walk together, we strengthen one another, become better neighbors, and reflect God’s love to Lakeland through hospitality and service.'
+          }
+        ],
+        formationTracks: [
+          {
+            label: 'Community',
+            heading: 'Community Formation',
+            lead: 'Intentional relationships that carry beyond a single Tuesday evening.',
+            pillar: 'Community in God',
+            image: './images/sermon_community_table.jpg',
+            caption: 'Fig. 01 — Weekly table fellowship and small group dialogue.',
+            practices: [
+              { title: 'Weekly Small Groups', detail: 'Gather once a week to discuss Scripture, share life honestly, and foster lasting friendships.' },
+              { title: 'Monthly Social Gatherings', detail: 'Relaxed dinners, coffee nights, and Lakeland outings built to welcome new and returning members.' },
+              { title: 'Service Projects', detail: 'Serving our local parish and neighborhood together through shared action and purpose.' },
+              { title: 'Peer Mentoring', detail: 'Accountability partnerships supporting young adults through college, work, and vocational discernment.' }
+            ]
+          },
+          {
+            label: 'Faith',
+            heading: 'Faith Formation',
+            lead: 'Grounded teaching rooted in Scripture, the Catechism, and Catholic tradition.',
+            pillar: 'Knowledge of God',
+            image: './images/sermon_sacred_scripture.jpg',
+            caption: 'Fig. 02 — Guided Scripture study and Catechism reading.',
+            practices: [
+              { title: 'Talks & Q&A Nights', detail: 'Regular conversations with priests, deacons, and theologians on core Church teachings.' },
+              { title: 'Scripture Studies & Book Clubs', detail: 'Guided reading groups to deepen fluency in the Bible and enduring spiritual classics.' },
+              { title: 'Apologetics Workshops', detail: 'Equipping young adults to articulate faith thoughtfully and answer tough contemporary questions.' },
+              { title: 'Catechism & Encyclicals', detail: 'Primary Church sources guiding every teaching series with clarity and fidelity.' }
+            ]
+          },
+          {
+            label: 'Spiritual',
+            heading: 'Spiritual Formation',
+            lead: 'Unrushed space to encounter Christ directly in prayer and the sacraments.',
+            pillar: 'Closeness with God',
+            image: './images/formation_prayer.jpg',
+            caption: 'Fig. 03 — Evening candlelit prayer and Eucharistic adoration.',
+            practices: [
+              { title: 'Silent Prayer & Adoration', detail: 'Dedicated evenings of Eucharistic adoration cultivating stillness and personal encounter.' },
+              { title: 'Sacramental Life', detail: 'Encouraging regular Confession and reception of the Eucharist as anchors of daily renewal.' },
+              { title: 'Prayer Traditions', detail: 'Hands-on formation in the Rosary, Lectio Divina, and the Liturgy of the Hours.' },
+              { title: 'Retreats & Pilgrimages', detail: 'Seasonal days of recollection and pilgrimage creating space for reflection and discernment.' }
+            ]
+          }
+        ],
+        contact: {
+          directorName: 'Dominic Stross',
+          directorRole: 'Director of Coram Deo Young Adults',
+          email: 'dominicstross@gmail.com',
+          phone: '(863) 409-1428',
+          instagramHandle: '@coramdeolakeland',
+          instagramUrl: 'https://www.instagram.com/coramdeolakeland/'
         }
-        if (data.hero.subtitle) document.getElementById('hero-subtitle').textContent = data.hero.subtitle;
-        if (data.hero.tagline) document.getElementById('hero-tagline').textContent = data.hero.tagline;
-        if (data.hero.meeting) document.getElementById('hero-meeting').textContent = data.hero.meeting;
-        if (data.hero.address) document.getElementById('hero-address').textContent = data.hero.address;
-        if (data.hero.launchNote) document.getElementById('hero-launch-note').textContent = data.hero.launchNote;
-        if (data.hero.heroImage) {
-          const heroImg = document.getElementById('img-hero');
-          heroImg.src = data.hero.heroImage;
-          heroImg.onerror = () => {
-            heroImg.style.display = 'none';
-            const wrap = document.getElementById('hero-image-wrap');
-            wrap.classList.add('flex', 'items-center', 'justify-center', 'text-sand-500', 'text-sm', 'p-6', 'text-center');
-            wrap.innerHTML = `<span>Upload hero image to<br/><code class="text-xs mt-1 inline-block">${data.hero.heroImage}</code></span>`;
-          };
+      };
+
+      // =========================================================
+      // 4. RENDER SITE CONTENT
+      // =========================================================
+      let currentTrackIndex = 0;
+
+      function renderSiteContent(data) {
+        // Hero
+        if (data.hero) {
+          if (data.hero.title) {
+            document.getElementById('hero-title').textContent = data.hero.title;
+            document.title = `${data.hero.title} · Lakeland, FL`;
+          }
+          if (data.hero.subtitle) document.getElementById('hero-subtitle').textContent = data.hero.subtitle;
+          if (data.hero.tagline) document.getElementById('hero-tagline').textContent = data.hero.tagline;
+          if (data.hero.meeting) document.getElementById('hero-meeting').textContent = data.hero.meeting;
+          if (data.hero.address) document.getElementById('hero-address').textContent = data.hero.address;
+          if (data.hero.launchNote) document.getElementById('hero-launch-note').textContent = data.hero.launchNote;
+          if (data.hero.heroImage) {
+            const heroImg = document.getElementById('img-hero');
+            heroImg.src = data.hero.heroImage;
+            heroImg.onerror = () => {
+              heroImg.style.display = 'none';
+              const wrap = document.getElementById('hero-image-wrap');
+              wrap.classList.add('flex', 'items-center', 'justify-center', 'text-sand-500', 'text-sm', 'p-6', 'text-center');
+              wrap.innerHTML = `<span>Upload hero image to<br/><code class="text-xs mt-1 inline-block">${data.hero.heroImage}</code></span>`;
+            };
+          }
         }
-      }
 
-      // About
-      if (data.about) {
-        if (data.about.purpose) document.getElementById('text-purpose').textContent = data.about.purpose;
-        if (data.about.mission) document.getElementById('text-mission').textContent = data.about.mission;
-      }
+        // About
+        if (data.about) {
+          if (data.about.purpose) document.getElementById('text-purpose').textContent = data.about.purpose;
+          if (data.about.mission) document.getElementById('text-mission').textContent = data.about.mission;
+        }
 
-      // Pillars
-      if (Array.isArray(data.pillars) && data.pillars.length) {
-        document.getElementById('pillars-grid').innerHTML = data.pillars.map((p) => `
+        // Pillars
+        if (Array.isArray(data.pillars) && data.pillars.length) {
+          document.getElementById('pillars-grid').innerHTML = data.pillars.map((p) => `
           <article class="p-8 rounded-2xl bg-sand-100/70 dark:bg-sand-900/50 border border-sand-200 dark:border-sand-800 flex flex-col gap-4">
             <div class="space-y-2">
               <span class="font-editorial text-3xl text-sand-400 dark:text-sand-500">${p.index || ''}</span>
@@ -589,54 +592,54 @@
             ${p.detail ? `<p class="text-xs text-sand-500 dark:text-sand-400 leading-relaxed pt-2 border-t border-sand-200/80 dark:border-sand-800/80">${p.detail}</p>` : ''}
           </article>
         `).join('');
+        }
+
+        // Formation Tracks (Interactive Tabs)
+        if (Array.isArray(data.formationTracks) && data.formationTracks.length) {
+          renderFormationTracks(data.formationTracks);
+        }
+
+        // Contact
+        if (data.contact) {
+          if (data.contact.directorName) document.getElementById('contact-director').textContent = data.contact.directorName;
+          if (data.contact.directorRole) document.getElementById('contact-role').textContent = data.contact.directorRole;
+          if (data.contact.email) {
+            const el = document.getElementById('contact-email');
+            el.textContent = data.contact.email;
+            el.href = `mailto:${data.contact.email}`;
+          }
+          if (data.contact.phone) {
+            const el = document.getElementById('contact-phone');
+            el.textContent = data.contact.phone;
+            el.href = `tel:${data.contact.phone.replace(/\D/g, '')}`;
+          }
+          if (data.contact.instagramHandle) {
+            const el = document.getElementById('contact-instagram');
+            el.textContent = data.contact.instagramHandle;
+            el.href = data.contact.instagramUrl || `https://www.instagram.com/${data.contact.instagramHandle.replace(/^@/, '')}/`;
+          }
+        }
       }
 
-      // Formation Tracks (Interactive Tabs)
-      if (Array.isArray(data.formationTracks) && data.formationTracks.length) {
-        renderFormationTracks(data.formationTracks);
-      }
+      function renderFormationTracks(tracks) {
+        const tabsWrap = document.getElementById('formation-tabs');
+        const panelWrap = document.getElementById('formation-panel');
 
-      // Contact
-      if (data.contact) {
-        if (data.contact.directorName) document.getElementById('contact-director').textContent = data.contact.directorName;
-        if (data.contact.directorRole) document.getElementById('contact-role').textContent = data.contact.directorRole;
-        if (data.contact.email) {
-          const el = document.getElementById('contact-email');
-          el.textContent = data.contact.email;
-          el.href = `mailto:${data.contact.email}`;
-        }
-        if (data.contact.phone) {
-          const el = document.getElementById('contact-phone');
-          el.textContent = data.contact.phone;
-          el.href = `tel:${data.contact.phone.replace(/\D/g, '')}`;
-        }
-        if (data.contact.instagramHandle) {
-          const el = document.getElementById('contact-instagram');
-          el.textContent = data.contact.instagramHandle;
-          el.href = data.contact.instagramUrl || `https://www.instagram.com/${data.contact.instagramHandle.replace(/^@/, '')}/`;
-        }
-      }
-    }
-
-    function renderFormationTracks(tracks) {
-      const tabsWrap = document.getElementById('formation-tabs');
-      const panelWrap = document.getElementById('formation-panel');
-
-      tabsWrap.innerHTML = tracks.map((t, i) => `
+        tabsWrap.innerHTML = tracks.map((t, i) => `
         <button data-idx="${i}" class="px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors ${i === currentTrackIndex ? 'bg-sand-900 text-sand-50 dark:bg-sand-100 dark:text-sand-950' : 'text-sand-600 dark:text-sand-300 hover:text-sand-950 dark:hover:text-sand-50'}">
           ${t.label}
         </button>
       `).join('');
 
-      tabsWrap.querySelectorAll('button').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          currentTrackIndex = Number(btn.dataset.idx);
-          renderFormationTracks(tracks);
+        tabsWrap.querySelectorAll('button').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            currentTrackIndex = Number(btn.dataset.idx);
+            renderFormationTracks(tracks);
+          });
         });
-      });
 
-      const active = tracks[currentTrackIndex] || tracks[0];
-      panelWrap.innerHTML = `
+        const active = tracks[currentTrackIndex] || tracks[0];
+        panelWrap.innerHTML = `
         <div class="lg:col-span-7 space-y-6">
           <div class="space-y-2">
             <span class="inline-block text-xs uppercase tracking-widest text-sand-500 dark:text-sand-400">Pillar: ${active.pillar || ''}</span>
@@ -660,172 +663,172 @@
           ${active.caption ? `<figcaption class="text-xs text-sand-500 dark:text-sand-400 italic">${active.caption}</figcaption>` : ''}
         </figure>
       `;
-    }
+      }
 
-    // =========================================================
-    // 5. FULL MARKDOWN PARSER (./content.md)
-    // =========================================================
-    function parseMarkdownToSiteData(md) {
-      const data = JSON.parse(JSON.stringify(DEFAULT_SITE_DATA));
-      const lines = md.split(/\r?\n/);
-      let section = '';
-      let currentPillar = null;
-      let currentTrack = null;
-      const pillars = [];
-      const tracks = [];
+      // =========================================================
+      // 5. FULL MARKDOWN PARSER (./content.md)
+      // =========================================================
+      function parseMarkdownToSiteData(md) {
+        const data = JSON.parse(JSON.stringify(DEFAULT_SITE_DATA));
+        const lines = md.split(/\r?\n/);
+        let section = '';
+        let currentPillar = null;
+        let currentTrack = null;
+        const pillars = [];
+        const tracks = [];
 
-      const getKV = (line) => {
-        const idx = line.indexOf(':');
-        if (idx === -1) return null;
-        return { key: line.slice(0, idx).trim().toLowerCase(), val: line.slice(idx + 1).trim() };
-      };
+        const getKV = (line) => {
+          const idx = line.indexOf(':');
+          if (idx === -1) return null;
+          return { key: line.slice(0, idx).trim().toLowerCase(), val: line.slice(idx + 1).trim() };
+        };
 
-      for (const raw of lines) {
-        const line = raw.trim();
-        if (!line) continue;
+        for (const raw of lines) {
+          const line = raw.trim();
+          if (!line) continue;
 
-        if (line.startsWith('# ')) {
-          data.hero.title = line.replace(/^#\s+/, '').trim();
-          continue;
-        }
-        if (line.startsWith('## ')) {
-          section = line.replace(/^##\s+/, '').trim().toUpperCase();
-          currentPillar = null;
-          currentTrack = null;
-          continue;
-        }
-        if (line.startsWith('### ')) {
-          const heading = line.replace(/^###\s+/, '').trim();
-          if (section === 'PILLARS') {
-            const match = heading.match(/^(\d+\.)\s*(.+)$/);
-            currentPillar = {
-              index: match ? match[1] : '',
-              name: match ? match[2].trim() : heading,
-              scriptureRef: '', quote: '', summary: '', detail: ''
-            };
-            pillars.push(currentPillar);
-          } else if (section === 'FORMATION TRACKS') {
-            currentTrack = {
-              label: heading,
-              heading: `${heading} Formation`,
-              lead: '', pillar: '', image: '', caption: '', practices: []
-            };
-            tracks.push(currentTrack);
+          if (line.startsWith('# ')) {
+            data.hero.title = line.replace(/^#\s+/, '').trim();
+            continue;
           }
-          continue;
-        }
+          if (line.startsWith('## ')) {
+            section = line.replace(/^##\s+/, '').trim().toUpperCase();
+            currentPillar = null;
+            currentTrack = null;
+            continue;
+          }
+          if (line.startsWith('### ')) {
+            const heading = line.replace(/^###\s+/, '').trim();
+            if (section === 'PILLARS') {
+              const match = heading.match(/^(\d+\.)\s*(.+)$/);
+              currentPillar = {
+                index: match ? match[1] : '',
+                name: match ? match[2].trim() : heading,
+                scriptureRef: '', quote: '', summary: '', detail: ''
+              };
+              pillars.push(currentPillar);
+            } else if (section === 'FORMATION TRACKS') {
+              currentTrack = {
+                label: heading,
+                heading: `${heading} Formation`,
+                lead: '', pillar: '', image: '', caption: '', practices: []
+              };
+              tracks.push(currentTrack);
+            }
+            continue;
+          }
 
-        if (section === 'HERO') {
-          const kv = getKV(line);
-          if (!kv) continue;
-          if (kv.key === 'subtitle') data.hero.subtitle = kv.val;
-          if (kv.key === 'tagline') data.hero.tagline = kv.val;
-          if (kv.key === 'meeting') data.hero.meeting = kv.val;
-          if (kv.key === 'address') data.hero.address = kv.val;
-          if (kv.key === 'launchnote') data.hero.launchNote = kv.val;
-          if (kv.key === 'heroimage') data.hero.heroImage = kv.val;
-        } else if (section === 'PURPOSE') {
-          data.about.purpose = line;
-        } else if (section === 'MISSION') {
-          data.about.mission = line;
-        } else if (section === 'PILLARS' && currentPillar) {
-          const kv = getKV(line);
-          if (!kv) continue;
-          if (kv.key === 'scripture') currentPillar.scriptureRef = kv.val;
-          if (kv.key === 'quote') currentPillar.quote = kv.val.replace(/^[“"]|[”"]$/g, '');
-          if (kv.key === 'summary') currentPillar.summary = kv.val;
-          if (kv.key === 'detail') currentPillar.detail = kv.val;
-        } else if (section === 'FORMATION TRACKS' && currentTrack) {
-          if (line.startsWith('- ')) {
-            const item = line.replace(/^-\s+/, '');
-            const parts = item.split('—').map((s) => s.trim());
-            currentTrack.practices.push({ title: parts[0] || '', detail: parts.slice(1).join(' — ') || '' });
-          } else {
+          if (section === 'HERO') {
             const kv = getKV(line);
             if (!kv) continue;
-            if (kv.key === 'heading') currentTrack.heading = kv.val;
-            if (kv.key === 'lead') currentTrack.lead = kv.val;
-            if (kv.key === 'pillar') currentTrack.pillar = kv.val;
-            if (kv.key === 'image') currentTrack.image = kv.val;
-            if (kv.key === 'caption') currentTrack.caption = kv.val;
+            if (kv.key === 'subtitle') data.hero.subtitle = kv.val;
+            if (kv.key === 'tagline') data.hero.tagline = kv.val;
+            if (kv.key === 'meeting') data.hero.meeting = kv.val;
+            if (kv.key === 'address') data.hero.address = kv.val;
+            if (kv.key === 'launchnote') data.hero.launchNote = kv.val;
+            if (kv.key === 'heroimage') data.hero.heroImage = kv.val;
+          } else if (section === 'PURPOSE') {
+            data.about.purpose = line;
+          } else if (section === 'MISSION') {
+            data.about.mission = line;
+          } else if (section === 'PILLARS' && currentPillar) {
+            const kv = getKV(line);
+            if (!kv) continue;
+            if (kv.key === 'scripture') currentPillar.scriptureRef = kv.val;
+            if (kv.key === 'quote') currentPillar.quote = kv.val.replace(/^[“"]|[”"]$/g, '');
+            if (kv.key === 'summary') currentPillar.summary = kv.val;
+            if (kv.key === 'detail') currentPillar.detail = kv.val;
+          } else if (section === 'FORMATION TRACKS' && currentTrack) {
+            if (line.startsWith('- ')) {
+              const item = line.replace(/^-\s+/, '');
+              const parts = item.split('—').map((s) => s.trim());
+              currentTrack.practices.push({ title: parts[0] || '', detail: parts.slice(1).join(' — ') || '' });
+            } else {
+              const kv = getKV(line);
+              if (!kv) continue;
+              if (kv.key === 'heading') currentTrack.heading = kv.val;
+              if (kv.key === 'lead') currentTrack.lead = kv.val;
+              if (kv.key === 'pillar') currentTrack.pillar = kv.val;
+              if (kv.key === 'image') currentTrack.image = kv.val;
+              if (kv.key === 'caption') currentTrack.caption = kv.val;
+            }
+          } else if (section === 'CONTACT') {
+            const kv = getKV(line);
+            if (!kv) continue;
+            if (kv.key === 'director') data.contact.directorName = kv.val;
+            if (kv.key === 'role') data.contact.directorRole = kv.val;
+            if (kv.key === 'email') data.contact.email = kv.val;
+            if (kv.key === 'phone') data.contact.phone = kv.val;
+            if (kv.key === 'instagram') data.contact.instagramHandle = kv.val;
+            if (kv.key === 'instagramurl') data.contact.instagramUrl = kv.val;
           }
-        } else if (section === 'CONTACT') {
-          const kv = getKV(line);
-          if (!kv) continue;
-          if (kv.key === 'director') data.contact.directorName = kv.val;
-          if (kv.key === 'role') data.contact.directorRole = kv.val;
-          if (kv.key === 'email') data.contact.email = kv.val;
-          if (kv.key === 'phone') data.contact.phone = kv.val;
-          if (kv.key === 'instagram') data.contact.instagramHandle = kv.val;
-          if (kv.key === 'instagramurl') data.contact.instagramUrl = kv.val;
+        }
+
+        if (pillars.length) data.pillars = pillars;
+        if (tracks.length) data.formationTracks = tracks;
+        return data;
+      }
+
+      async function loadSiteContent() {
+        // Render defaults immediately so page never flashes blank
+        renderSiteContent(DEFAULT_SITE_DATA);
+
+        const loadJson = async () => {
+          const res = await fetch(`${REPO_FILES.siteJson}?v=${Date.now()}`, { cache: 'no-store' });
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          const json = await res.json();
+          renderSiteContent(json);
+          console.log('[Coram Deo] Loaded data/site.json successfully.');
+        };
+
+        const loadMd = async () => {
+          const res = await fetch(`${REPO_FILES.markdown}?v=${Date.now()}`, { cache: 'no-store' });
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          const md = await res.text();
+          renderSiteContent(parseMarkdownToSiteData(md));
+          console.log('[Coram Deo] Loaded content.md successfully.');
+        };
+
+        if (DATA_SOURCE === 'markdown') {
+          try { await loadMd(); }
+          catch { try { await loadJson(); } catch (e) { console.warn('[Coram Deo] Using built-in defaults.', e); } }
+        } else {
+          try { await loadJson(); }
+          catch { try { await loadMd(); } catch (e) { console.warn('[Coram Deo] Using built-in defaults.', e); } }
         }
       }
 
-      if (pillars.length) data.pillars = pillars;
-      if (tracks.length) data.formationTracks = tracks;
-      return data;
-    }
-
-    async function loadSiteContent() {
-      // Render defaults immediately so page never flashes blank
-      renderSiteContent(DEFAULT_SITE_DATA);
-
-      const loadJson = async () => {
-        const res = await fetch(`${REPO_FILES.siteJson}?v=${Date.now()}`, { cache: 'no-store' });
+      // =========================================================
+      // 6. LIVE EXCEL LOADERS (SheetJS + cache-busting)
+      // =========================================================
+      async function fetchExcelRows(path) {
+        const res = await fetch(`${path}?v=${Date.now()}`, { cache: 'no-store' });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const json = await res.json();
-        renderSiteContent(json);
-        console.log('[Coram Deo] Loaded data/site.json successfully.');
-      };
-
-      const loadMd = async () => {
-        const res = await fetch(`${REPO_FILES.markdown}?v=${Date.now()}`, { cache: 'no-store' });
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const md = await res.text();
-        renderSiteContent(parseMarkdownToSiteData(md));
-        console.log('[Coram Deo] Loaded content.md successfully.');
-      };
-
-      if (DATA_SOURCE === 'markdown') {
-        try { await loadMd(); }
-        catch { try { await loadJson(); } catch (e) { console.warn('[Coram Deo] Using built-in defaults.', e); } }
-      } else {
-        try { await loadJson(); }
-        catch { try { await loadMd(); } catch (e) { console.warn('[Coram Deo] Using built-in defaults.', e); } }
+        const buffer = await res.arrayBuffer();
+        const workbook = XLSX.read(buffer, { type: 'array' });
+        return XLSX.utils.sheet_to_json(workbook.Sheets[workbook.SheetNames[0]], { defval: '' });
       }
-    }
 
-    // =========================================================
-    // 6. LIVE EXCEL LOADERS (SheetJS + cache-busting)
-    // =========================================================
-    async function fetchExcelRows(path) {
-      const res = await fetch(`${path}?v=${Date.now()}`, { cache: 'no-store' });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const buffer = await res.arrayBuffer();
-      const workbook = XLSX.read(buffer, { type: 'array' });
-      return XLSX.utils.sheet_to_json(workbook.Sheets[workbook.SheetNames[0]], { defval: '' });
-    }
+      let allAnnouncements = [];
+      let allSchedule = [];
 
-    let allAnnouncements = [];
-    let allSchedule = [];
-
-    async function loadAnnouncements() {
-      const container = document.getElementById('announcements-list');
-      try {
-        allAnnouncements = await fetchExcelRows(REPO_FILES.announcements);
-        renderFilters('announcement-filters', allAnnouncements, renderAnnouncements);
-        renderAnnouncements('All');
-        console.log(`[Coram Deo] Loaded ${allAnnouncements.length} announcements.`);
-      } catch (err) {
-        container.innerHTML = `<div class="col-span-full p-6 rounded-2xl border border-dashed border-sand-300 dark:border-sand-700 text-sm text-sand-500">No <code>announcements.xlsx</code> found yet.</div>`;
+      async function loadAnnouncements() {
+        const container = document.getElementById('announcements-list');
+        try {
+          allAnnouncements = await fetchExcelRows(REPO_FILES.announcements);
+          renderFilters('announcement-filters', allAnnouncements, renderAnnouncements);
+          renderAnnouncements('All');
+          console.log(`[Coram Deo] Loaded ${allAnnouncements.length} announcements.`);
+        } catch (err) {
+          container.innerHTML = `<div class="col-span-full p-6 rounded-2xl border border-dashed border-sand-300 dark:border-sand-700 text-sm text-sand-500">No <code>announcements.xlsx</code> found yet.</div>`;
+        }
       }
-    }
 
-    function renderAnnouncements(category) {
-      const container = document.getElementById('announcements-list');
-      const rows = category === 'All' ? allAnnouncements : allAnnouncements.filter((a) => a.Category === category);
-      if (!rows.length) { container.innerHTML = `<p class="text-sm text-sand-500">No announcements in this category.</p>`; return; }
-      container.innerHTML = rows.map((a) => `
+      function renderAnnouncements(category) {
+        const container = document.getElementById('announcements-list');
+        const rows = category === 'All' ? allAnnouncements : allAnnouncements.filter((a) => a.Category === category);
+        if (!rows.length) { container.innerHTML = `<p class="text-sm text-sand-500">No announcements in this category.</p>`; return; }
+        container.innerHTML = rows.map((a) => `
         <article class="p-6 rounded-2xl bg-sand-100/70 dark:bg-sand-900/50 border border-sand-200 dark:border-sand-800 flex flex-col justify-between gap-4">
           <div class="space-y-2">
             <div class="flex items-center justify-between gap-2 text-xs text-sand-500 dark:text-sand-400">
@@ -838,25 +841,25 @@
           ${a.ActionLabel && a.ActionTarget ? `<a href="${a.ActionTarget}" target="_blank" rel="noopener" class="text-xs font-medium underline decoration-sand-400">${a.ActionLabel} →</a>` : ''}
         </article>
       `).join('');
-    }
-
-    async function loadSchedule() {
-      const container = document.getElementById('schedule-list');
-      try {
-        allSchedule = await fetchExcelRows(REPO_FILES.schedule);
-        renderFilters('schedule-filters', allSchedule, renderSchedule);
-        renderSchedule('All');
-        console.log(`[Coram Deo] Loaded ${allSchedule.length} events.`);
-      } catch (err) {
-        container.innerHTML = `<div class="p-6 rounded-2xl border border-dashed border-sand-300 dark:border-sand-700 text-sm text-sand-500">No <code>schedule.xlsx</code> found yet.</div>`;
       }
-    }
 
-    function renderSchedule(category) {
-      const container = document.getElementById('schedule-list');
-      const rows = category === 'All' ? allSchedule : allSchedule.filter((e) => e.Category === category);
-      if (!rows.length) { container.innerHTML = `<p class="text-sm text-sand-500">No upcoming events in this category.</p>`; return; }
-      container.innerHTML = rows.map((e) => `
+      async function loadSchedule() {
+        const container = document.getElementById('schedule-list');
+        try {
+          allSchedule = await fetchExcelRows(REPO_FILES.schedule);
+          renderFilters('schedule-filters', allSchedule, renderSchedule);
+          renderSchedule('All');
+          console.log(`[Coram Deo] Loaded ${allSchedule.length} events.`);
+        } catch (err) {
+          container.innerHTML = `<div class="p-6 rounded-2xl border border-dashed border-sand-300 dark:border-sand-700 text-sm text-sand-500">No <code>schedule.xlsx</code> found yet.</div>`;
+        }
+      }
+
+      function renderSchedule(category) {
+        const container = document.getElementById('schedule-list');
+        const rows = category === 'All' ? allSchedule : allSchedule.filter((e) => e.Category === category);
+        if (!rows.length) { container.innerHTML = `<p class="text-sm text-sand-500">No upcoming events in this category.</p>`; return; }
+        container.innerHTML = rows.map((e) => `
         <article class="p-6 rounded-2xl bg-sand-100/70 dark:bg-sand-900/50 border border-sand-200 dark:border-sand-800 grid md:grid-cols-12 gap-4 items-start">
           <div class="md:col-span-3 space-y-0.5">
             <p class="font-medium text-sand-900 dark:text-sand-100">${e.Date || 'TBA'}</p>
@@ -873,207 +876,207 @@
           </div>
         </article>
       `).join('');
-    }
+      }
 
-    function renderFilters(wrapId, rows, onSelect) {
-      const wrap = document.getElementById(wrapId);
-      const cats = ['All', ...new Set(rows.map((r) => r.Category).filter(Boolean))];
-      if (cats.length <= 1) { wrap.innerHTML = ''; return; }
-      wrap.innerHTML = cats.map((c, i) => `
+      function renderFilters(wrapId, rows, onSelect) {
+        const wrap = document.getElementById(wrapId);
+        const cats = ['All', ...new Set(rows.map((r) => r.Category).filter(Boolean))];
+        if (cats.length <= 1) { wrap.innerHTML = ''; return; }
+        wrap.innerHTML = cats.map((c, i) => `
         <button data-cat="${c}" class="px-3.5 py-1.5 rounded-full text-xs border transition-colors ${i === 0 ? 'bg-sand-900 text-sand-50 dark:bg-sand-100 dark:text-sand-950 border-transparent' : 'border-sand-300 dark:border-sand-700 text-sand-600 dark:text-sand-300 hover:bg-sand-100 dark:hover:bg-sand-900'}">${c}</button>
       `).join('');
-      wrap.querySelectorAll('button').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          wrap.querySelectorAll('button').forEach((b) => {
-            b.className = 'px-3.5 py-1.5 rounded-full text-xs border transition-colors border-sand-300 dark:border-sand-700 text-sand-600 dark:text-sand-300 hover:bg-sand-100 dark:hover:bg-sand-900';
+        wrap.querySelectorAll('button').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            wrap.querySelectorAll('button').forEach((b) => {
+              b.className = 'px-3.5 py-1.5 rounded-full text-xs border transition-colors border-sand-300 dark:border-sand-700 text-sand-600 dark:text-sand-300 hover:bg-sand-100 dark:hover:bg-sand-900';
+            });
+            btn.className = 'px-3.5 py-1.5 rounded-full text-xs border transition-colors bg-sand-900 text-sand-50 dark:bg-sand-100 dark:text-sand-950 border-transparent';
+            onSelect(btn.dataset.cat);
           });
-          btn.className = 'px-3.5 py-1.5 rounded-full text-xs border transition-colors bg-sand-900 text-sand-50 dark:bg-sand-100 dark:text-sand-950 border-transparent';
-          onSelect(btn.dataset.cat);
         });
-      });
-    }
-
-    // =========================================================
-    // 7. INTEREST FORM (Formspree AJAX)
-    // =========================================================
-    document.getElementById('interest-form').addEventListener('submit', async (ev) => {
-      ev.preventDefault();
-      const form = ev.target;
-      const status = document.getElementById('form-status');
-      status.classList.remove('hidden', 'text-emerald-700', 'dark:text-emerald-400', 'text-red-700', 'dark:text-red-400');
-
-      if (form.action.includes('YOUR_FORM_ID')) {
-        status.textContent = 'Form endpoint not configured yet. Replace YOUR_FORM_ID in index.html with your Formspree ID.';
-        status.classList.add('text-red-700', 'dark:text-red-400');
-        return;
       }
 
-      try {
-        const res = await fetch(form.action, {
-          method: 'POST',
-          body: new FormData(form),
-          headers: { Accept: 'application/json' }
-        });
-        if (res.ok) {
-          form.reset();
-          status.textContent = 'Thank you! Your interest form has been sent.';
-          status.classList.add('text-emerald-700', 'dark:text-emerald-400');
-        } else {
-          throw new Error('Failed');
+      // =========================================================
+      // 7. INTEREST FORM (Formspree AJAX)
+      // =========================================================
+      document.getElementById('interest-form').addEventListener('submit', async (ev) => {
+        ev.preventDefault();
+        const form = ev.target;
+        const status = document.getElementById('form-status');
+        status.classList.remove('hidden', 'text-emerald-700', 'dark:text-emerald-400', 'text-red-700', 'dark:text-red-400');
+
+        if (form.action.includes('YOUR_FORM_ID')) {
+          status.textContent = 'Form endpoint not configured yet. Replace YOUR_FORM_ID in index.html with your Formspree ID.';
+          status.classList.add('text-red-700', 'dark:text-red-400');
+          return;
         }
-      } catch {
-        status.textContent = 'Something went wrong sending the form. Please email dominicstross@gmail.com directly.';
-        status.classList.add('text-red-700', 'dark:text-red-400');
+
+        try {
+          const res = await fetch(form.action, {
+            method: 'POST',
+            body: new FormData(form),
+            headers: { Accept: 'application/json' }
+          });
+          if (res.ok) {
+            form.reset();
+            status.textContent = 'Thank you! Your interest form has been sent.';
+            status.classList.add('text-emerald-700', 'dark:text-emerald-400');
+          } else {
+            throw new Error('Failed');
+          }
+        } catch {
+          status.textContent = 'Something went wrong sending the form. Please email dominicstross@gmail.com directly.';
+          status.classList.add('text-red-700', 'dark:text-red-400');
+        }
+      });
+
+      // =========================================================
+      // 8. DAILY CATHOLIC READINGS (Universalis JSONP)
+      // =========================================================
+      let dailyReadingsItems = [];
+      let currentReadingIndex = 0;
+
+      function formatTodayForUniversalis() {
+        const now = new Date();
+        const y = now.getFullYear();
+        const m = String(now.getMonth() + 1).padStart(2, '0');
+        const d = String(now.getDate()).padStart(2, '0');
+        return `${y}${m}${d}`;
       }
-    });
 
-    // =========================================================
-    // 8. DAILY CATHOLIC READINGS (Universalis JSONP)
-    // =========================================================
-    let dailyReadingsItems = [];
-    let currentReadingIndex = 0;
+      function formatUsccbDateLink() {
+        const now = new Date();
+        const mm = String(now.getMonth() + 1).padStart(2, '0');
+        const dd = String(now.getDate()).padStart(2, '0');
+        const yy = String(now.getFullYear()).slice(-2);
+        return `https://bible.usccb.org/bible/readings/${mm}${dd}${yy}.cfm`;
+      }
 
-    function formatTodayForUniversalis() {
-      const now = new Date();
-      const y = now.getFullYear();
-      const m = String(now.getMonth() + 1).padStart(2, '0');
-      const d = String(now.getDate()).padStart(2, '0');
-      return `${y}${m}${d}`;
-    }
+      function cleanReadingHtml(rawHtml) {
+        if (!rawHtml) return '';
+        return rawHtml
+          .replace(/<a[^>]*>(.*?)<\/a>/gi, '$1')
+          .replace(/style="[^"]*"/gi, '')
+          .replace(/class="[^"]*"/gi, '');
+      }
 
-    function formatUsccbDateLink() {
-      const now = new Date();
-      const mm = String(now.getMonth() + 1).padStart(2, '0');
-      const dd = String(now.getDate()).padStart(2, '0');
-      const yy = String(now.getFullYear()).slice(-2);
-      return `https://bible.usccb.org/bible/readings/${mm}${dd}${yy}.cfm`;
-    }
+      function renderReadingTabs() {
+        const tabsWrap = document.getElementById('readings-tabs');
+        if (!tabsWrap) return;
 
-    function cleanReadingHtml(rawHtml) {
-      if (!rawHtml) return '';
-      return rawHtml
-        .replace(/<a[^>]*>(.*?)<\/a>/gi, '$1')
-        .replace(/style="[^"]*"/gi, '')
-        .replace(/class="[^"]*"/gi, '');
-    }
-
-    function renderReadingTabs() {
-      const tabsWrap = document.getElementById('readings-tabs');
-      if (!tabsWrap) return;
-
-      tabsWrap.innerHTML = dailyReadingsItems.map((item, i) => `
+        tabsWrap.innerHTML = dailyReadingsItems.map((item, i) => `
     <button type="button" data-ridx="${i}"
       class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors ${i === currentReadingIndex
-          ? 'bg-sand-900 text-sand-50 dark:bg-sand-100 dark:text-sand-950'
-          : 'text-sand-600 dark:text-sand-300 hover:text-sand-950 dark:hover:text-sand-50'
-        }">
+            ? 'bg-sand-900 text-sand-50 dark:bg-sand-100 dark:text-sand-950'
+            : 'text-sand-600 dark:text-sand-300 hover:text-sand-950 dark:hover:text-sand-50'
+          }">
       ${item.shortLabel}
     </button>
   `).join('');
 
-      tabsWrap.querySelectorAll('button').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          currentReadingIndex = Number(btn.dataset.ridx);
+        tabsWrap.querySelectorAll('button').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            currentReadingIndex = Number(btn.dataset.ridx);
+            renderReadingTabs();
+            renderActiveReading();
+          });
+        });
+      }
+
+      function renderActiveReading() {
+        const item = dailyReadingsItems[currentReadingIndex];
+        if (!item) return;
+
+        document.getElementById('reading-label').textContent = item.label;
+        document.getElementById('reading-citation').textContent = item.source || item.label;
+        document.getElementById('reading-body').innerHTML = cleanReadingHtml(item.text);
+      }
+
+      // Global JSONP callback required by Universalis
+      window.universalisCallback = function (data) {
+        try {
+          const dateEl = document.getElementById('readings-date');
+          const feastEl = document.getElementById('readings-feast');
+
+          const todayFormatted = new Date().toLocaleDateString('en-US', {
+            weekday: 'long',
+            month: 'long',
+            day: 'numeric',
+            year: 'numeric'
+          });
+          if (dateEl) dateEl.textContent = todayFormatted;
+
+          // Strip any HTML tags from the liturgical day title
+          if (feastEl && data.day) {
+            const tmp = document.createElement('div');
+            tmp.innerHTML = data.day;
+            feastEl.textContent = tmp.textContent.trim();
+          }
+
+          const candidates = [
+            { key: 'Mass_R1', shortLabel: 'First Reading', label: 'First Reading' },
+            { key: 'Mass_Ps', shortLabel: 'Psalm', label: 'Responsorial Psalm' },
+            { key: 'Mass_R2', shortLabel: 'Second Reading', label: 'Second Reading' },
+            { key: 'Mass_G', shortLabel: 'Gospel', label: 'Holy Gospel' }
+          ];
+
+          dailyReadingsItems = candidates
+            .filter((c) => data[c.key] && data[c.key].text)
+            .map((c) => ({
+              shortLabel: c.shortLabel,
+              label: c.label,
+              source: data[c.key].source || '',
+              text: data[c.key].text
+            }));
+
+          if (!dailyReadingsItems.length) {
+            throw new Error('No reading entries returned');
+          }
+
+          // Default to Gospel if present, otherwise First Reading
+          const gospelIdx = dailyReadingsItems.findIndex((i) => i.shortLabel === 'Gospel');
+          currentReadingIndex = gospelIdx !== -1 ? gospelIdx : 0;
+
           renderReadingTabs();
           renderActiveReading();
-        });
-      });
-    }
+        } catch (err) {
+          showReadingsFallback();
+        }
+      };
 
-    function renderActiveReading() {
-      const item = dailyReadingsItems[currentReadingIndex];
-      if (!item) return;
-
-      document.getElementById('reading-label').textContent = item.label;
-      document.getElementById('reading-citation').textContent = item.source || item.label;
-      document.getElementById('reading-body').innerHTML = cleanReadingHtml(item.text);
-    }
-
-    // Global JSONP callback required by Universalis
-    window.universalisCallback = function (data) {
-      try {
-        const dateEl = document.getElementById('readings-date');
+      function showReadingsFallback() {
         const feastEl = document.getElementById('readings-feast');
+        const bodyEl = document.getElementById('reading-body');
+        const link = formatUsccbDateLink();
 
-        const todayFormatted = new Date().toLocaleDateString('en-US', {
-          weekday: 'long',
-          month: 'long',
-          day: 'numeric',
-          year: 'numeric'
-        });
-        if (dateEl) dateEl.textContent = todayFormatted;
-
-        // Strip any HTML tags from the liturgical day title
-        if (feastEl && data.day) {
-          const tmp = document.createElement('div');
-          tmp.innerHTML = data.day;
-          feastEl.textContent = tmp.textContent.trim();
-        }
-
-        const candidates = [
-          { key: 'Mass_R1', shortLabel: 'First Reading', label: 'First Reading' },
-          { key: 'Mass_Ps', shortLabel: 'Psalm', label: 'Responsorial Psalm' },
-          { key: 'Mass_R2', shortLabel: 'Second Reading', label: 'Second Reading' },
-          { key: 'Mass_G', shortLabel: 'Gospel', label: 'Holy Gospel' }
-        ];
-
-        dailyReadingsItems = candidates
-          .filter((c) => data[c.key] && data[c.key].text)
-          .map((c) => ({
-            shortLabel: c.shortLabel,
-            label: c.label,
-            source: data[c.key].source || '',
-            text: data[c.key].text
-          }));
-
-        if (!dailyReadingsItems.length) {
-          throw new Error('No reading entries returned');
-        }
-
-        // Default to Gospel if present, otherwise First Reading
-        const gospelIdx = dailyReadingsItems.findIndex((i) => i.shortLabel === 'Gospel');
-        currentReadingIndex = gospelIdx !== -1 ? gospelIdx : 0;
-
-        renderReadingTabs();
-        renderActiveReading();
-      } catch (err) {
-        showReadingsFallback();
-      }
-    };
-
-    function showReadingsFallback() {
-      const feastEl = document.getElementById('readings-feast');
-      const bodyEl = document.getElementById('reading-body');
-      const link = formatUsccbDateLink();
-
-      if (feastEl) feastEl.textContent = 'View today’s Catholic Mass readings';
-      if (bodyEl) {
-        bodyEl.innerHTML = `
+        if (feastEl) feastEl.textContent = 'View today’s Catholic Mass readings';
+        if (bodyEl) {
+          bodyEl.innerHTML = `
       <p class="text-sm font-sans text-sand-600 dark:text-sand-300 leading-relaxed">
         Today’s readings could not be loaded automatically right now. You can read them directly at
         <a href="${link}" target="_blank" rel="noopener" class="underline decoration-sand-400">bible.usccb.org</a>.
       </p>
     `;
+        }
       }
-    }
 
-    function loadDailyReadings() {
-      const usccbLink = document.getElementById('readings-usccb-link');
-      if (usccbLink) usccbLink.href = formatUsccbDateLink();
+      function loadDailyReadings() {
+        const usccbLink = document.getElementById('readings-usccb-link');
+        if (usccbLink) usccbLink.href = formatUsccbDateLink();
 
-      const dateCode = formatTodayForUniversalis();
-      const script = document.createElement('script');
-      script.src = `https://universalis.com/USA/${dateCode}/jsonpmass.js`;
-      script.async = true;
-      script.onerror = showReadingsFallback;
-      document.body.appendChild(script);
-    }
-    // Boot
-    loadSiteContent();
-    loadAnnouncements();
-    loadSchedule();
-    loadDailyReadings();
-  </script>
+        const dateCode = formatTodayForUniversalis();
+        const script = document.createElement('script');
+        script.src = `https://universalis.com/USA/${dateCode}/jsonpmass.js`;
+        script.async = true;
+        script.onerror = showReadingsFallback;
+        document.body.appendChild(script);
+      }
+      // Boot
+      loadSiteContent();
+      loadAnnouncements();
+      loadSchedule();
+      loadDailyReadings();
+    </script>
 </body>
 
 </html>
