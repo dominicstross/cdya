@@ -15,7 +15,7 @@
     "pillars": [
         {
             "index": "01.",
-            "name": "Community in God",
+            "name": "Community in God (Community)",
             "scriptureRef": "Matthew 18:20",
             "quote": "For where two or three are gathered in my name, there am I in the midst of them.",
             "summary": "Building authentic, Christ-centered friendships—walking together as the Body of Christ so our community reflects the presence of God.",
@@ -23,7 +23,7 @@
         },
         {
             "index": "02.",
-            "name": "Knowledge of God",
+            "name": "Knowledge of God (Faith)",
             "scriptureRef": "1 Corinthians 2:5",
             "quote": "That your faith may not rest in the wisdom of men but in the power of God.",
             "summary": "Growing in understanding of Scripture, Catholic teaching, and the life of the Church so every part of daily life is lived in the light of God’s presence.",
@@ -31,7 +31,7 @@
         },
         {
             "index": "03.",
-            "name": "Closeness with God",
+            "name": "Closeness with God (Spiritual)",
             "scriptureRef": "James 4:8",
             "quote": "Draw near to God, and he will draw near to you.",
             "summary": "Cultivating a deep, personal relationship with Christ through prayer, the sacraments, and daily devotion in every joyful or difficult season.",
@@ -53,15 +53,7 @@
                 },
                 {
                     "title": "Monthly Social Gatherings",
-                    "detail": "Relaxed dinners, coffee nights, and Lakeland outings built to welcome new and returning members."
-                },
-                {
-                    "title": "Service Projects",
-                    "detail": "Serving our local parish and neighborhood together through shared action and purpose."
-                },
-                {
-                    "title": "Peer Mentoring",
-                    "detail": "Accountability partnerships supporting young adults through college, work, and vocational discernment."
+                    "detail": "Every second Tuesday, relaxed dinners, coffee nights, and Lakeland outings built to welcome new and returning members."
                 }
             ]
         },
@@ -79,7 +71,7 @@
                 },
                 {
                     "title": "Scripture Studies & Book Clubs",
-                    "detail": "Guided reading groups to deepen fluency in the Bible and enduring spiritual classics."
+                    "detail": "Guided reading to deepen fluency in the Bible and enduring spiritual classics."
                 },
                 {
                     "title": "Apologetics Workshops",
